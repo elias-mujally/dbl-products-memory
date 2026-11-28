@@ -1,6 +1,10 @@
 # AI Handoff — Legacy Intelligence
 
-## استئناف موثق — 2026-11-28
+## استئناف المنتج المدمج — 2026-11-28
+
+ابدأ من [الحالة الحالية](CURRENT_STATUS.md) و[سجل دمج Native وDesktop Preview](engineering/desktop-live-catalog-preview-20261128/MAIN_INTEGRATION_20261128.md). أساس التأهيل Offline هو `0a3e97d`. تأهيل هذا الإصدار حيًا لم يُنفّذ؛ راجع أدلة كل حزمة ضمن نطاقها عند استئناف العمل.
+
+## استئناف من دليل الحزمة الجانبية السابقة — 2026-11-28
 
 اقرأ [CURRENT_STATUS](CURRENT_STATUS.md) و[سجل Desktop Live Catalog Preview](engineering/desktop-live-catalog-preview-20261128/README.md). ثبت عرض خمسة أصناف بإيصال `DISPLAYED` وتطابقت بصمة ملفات الحالة بعد إغلاق النسخة الجانبية. افصل نتيجة العرض عن تحقق تشفير جلسة القارئ ومصدر إيصال `FAILED`، فكلاهما بقي غير متحقق. وصف المعاينة كمقترح في استئناف 22 نوفمبر يسبق هذه التجربة. أي تشغيل جديد يحتاج تفويضًا مستقلاً.
 
