@@ -2,6 +2,8 @@
 
 ## إضافة التقدم — 2026-11-28
 
+- **VERIFIED — دمج المنتج:** PR #49 ثم PR #50 باستخدام Merge Commit. نجح CI على Windows وUbuntu لكل commit دمج، وأصبح `main` عند `0a3e97d` جاهزًا للتأهيل Offline. التأهيل الحي لهذا الإصدار لم يُنفّذ. [معرّفات الدمج وتشغيلات CI](engineering/desktop-live-catalog-preview-20261128/MAIN_INTEGRATION_20261128.md)
+
 - **23 نوفمبر — VERIFIED:** عرض خمسة أصناف من ERP في Desktop Live Catalog Preview الجانبي، مع إيصال `DISPLAYED`.
 - **28 نوفمبر — VERIFIED:** انتهاء عمليات النسخة الجانبية، وSQL في حالة `Stopped` عند الالتقاط النهائي، ومقارنة بصمة 254 ملف حالة بنتيجة `MATCH`.
 - **NOT VERIFIED:** التشفير المستقل لجلسة قارئ المنتج ومصدر إيصال `FAILED` المنفصل. [سجل الأدلة وحدود الإثبات](engineering/desktop-live-catalog-preview-20261128/README.md)

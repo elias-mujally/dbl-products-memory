@@ -1,6 +1,10 @@
 # Legacy Intelligence — Current Status
 
-## الحالة المرجعية — 2026-11-28
+## الحالة المرجعية للمنتج المدمج — 2026-11-28
+
+**VERIFIED:** دمج PR #49 وPR #50، ونجاح CI بعد كل دمج على Windows وUbuntu. أصبح `main` عند `0a3e97d` **جاهزًا للتأهيل Offline**. **LIVE QUALIFICATION NOT PERFORMED** لهذا الإصدار. [سجل الدمج ونتائج CI](engineering/desktop-live-catalog-preview-20261128/MAIN_INTEGRATION_20261128.md)
+
+## دليل الحزمة الجانبية السابقة — 2026-11-28
 
 **VERIFIED:** عرض Desktop Live Catalog Preview خمسة أصناف حقيقية عبر الحزمة الجانبية المحدودة بـ`TOP (5)` في 23 نوفمبر، وثبته إيصال `DISPLAYED`. في الفحص القرائي يوم 28 نوفمبر، انتهت عمليات النسخة الجانبية، وكانت SQL في حالة `Stopped`، وتطابقت البصمة المجمعة لـ254 ملف حالة. [سجل العرض والفحص والأدلة](engineering/desktop-live-catalog-preview-20261128/README.md)
 

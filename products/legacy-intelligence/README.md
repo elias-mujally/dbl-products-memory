@@ -2,6 +2,10 @@
 
 ## نقطة البدء الحالية — 2026-11-28
 
+ابدأ من [CURRENT_STATUS](CURRENT_STATUS.md) و[سجل دمج Native وDesktop Preview في main](engineering/desktop-live-catalog-preview-20261128/MAIN_INTEGRATION_20261128.md). أساس المنتج `0a3e97d` جاهز للتأهيل Offline؛ تأهيله الحي لم يُنفّذ.
+
+## دليل المعاينة الجانبية السابقة — 2026-11-28
+
 ابدأ من [CURRENT_STATUS](CURRENT_STATUS.md) ثم [سجل Desktop Live Catalog Preview](engineering/desktop-live-catalog-preview-20261128/README.md). ثبت عرض خمسة أصناف في المعاينة الجانبية بإيصال `DISPLAYED`، وتطابقت بصمة 254 ملف حالة بعد الإغلاق. يبقى تحقق تشفير جلسة قارئ المنتج ومصدر إيصال `FAILED` غير محسومين.
 
 ## نقطة البدء التاريخية — 2026-11-22
