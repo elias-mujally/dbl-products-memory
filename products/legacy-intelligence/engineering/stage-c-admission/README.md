@@ -1,5 +1,7 @@
 # Stage C Admission & Trusted Source Architecture Proposal
 
+> **حالة التنفيذ — 2026-11-29.** الوصف المؤرخ أدناه يحفظ المقترح قبل التنفيذ. دمج المنتج S1–S5 وأصبحت الالتزامات `4036ae3` و`0b71b75` و`d185ff1` و`95e60d5` و`8758317` أسلاف `0a3e97d51202503fa182f844af217c2ab710b3cb`. واجهة القبول العامة محدودة بـSynthetic. بقيت هوية واكتمال مصادر ERP الحقيقية وحق قبولها خارج هذا التأهيل. [S1](../catalog-s1/README.md) · [S2](../catalog-s2/README.md) · [S3](../catalog-s3/README.md) · [S4](../catalog-s4/README.md) · [S5](../catalog-s5/README.md).
+
 2026-10-25 · **تصميم مقترح فقط — التنفيذ غير معتمد ولم يبدأ.**
 
 اعتمد المالك نتائج Stage B ضمن الاختبارات الاصطناعية، وفوّض إعداد هذا المقترح فقط. هذا لا يعتمد موصل ERP أو مزامنة تشغيلية أو migration أو تغيير المحرك والبروتوكول أو دمجًا. ما زال [PR22 للمنتج](https://github.com/elias-mujally/dbl-legacy-intelligence/pull/22) و[PR15 للذاكرة](https://github.com/elias-mujally/dbl-products-memory/pull/15) مفتوحين كـDraft؛ الاعتماد في المحادثة ليس دمجًا في GitHub.

@@ -1,5 +1,9 @@
 # Legacy Intelligence — Decisions
 
+## قرار المالك — 2026-11-29
+
+هدف الإصدار التجاري الأول Desktop مباشر إلى Motakamel Plus مع حفظ محلي، والاستيراد الملفي قدرة إضافية. حافظ على المعمارية الحالية و[ADR-001](DECISIONS/ADR-001-SQL-SERVER-DUAL-TRANSPORT.md). اعتماد اتجاه الحفظ لا يغيّر حد المعاينة الجزئية ولا يجيز تطوير الرحلة المؤجلة في الموجات 1–3. آخر حالة تنفيذ وأدلتها في [الحالة الحالية](CURRENT_STATUS.md) و[تسلسل PKI وTLS وNative](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md). قسم 16 نوفمبر أدناه سجل مرحلي.
+
 ## سجل نطاق القرارات — 2026-11-16
 
 التصنيفات وأصل الأدلة في [سجل التدقيق](engineering/memory-consolidation-20261116/README.md)، والتسلسل في [PROGRESS_HISTORY](PROGRESS_HISTORY.md). هذا توحيد لقرارات المالك السابقة، ولا يمنح صلاحيات جديدة:

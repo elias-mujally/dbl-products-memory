@@ -1,5 +1,11 @@
 # AI Handoff — Legacy Intelligence
 
+## الاستئناف المعتمد بعد الموجات 1–3
+
+استأنف من المنتج عند [`28bfd803d5b15df2d1e28af5a4b341a678e8eb2d`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/28bfd803d5b15df2d1e28af5a4b341a678e8eb2d) و[سجل إغلاق الموجات الثلاث](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md). نقطة الاستئناف الرسمية هي الموجة الرابعة وDBL-AUD-001، رحلة Desktop مباشرة إلى Motakamel Plus مع قبول لقطة وحفظ محلي وتدقيق وإعادة فتح. ابدأ التنفيذ بعد موافقة المالك الخاصة بهذه الموجة. تأهيل الحزمة الحالية اصطناعي على المضيف. تبقى نتائج المختبر السابقة مرتبطة بحزمها.
+
+ابدأ من [CURRENT_STATUS](CURRENT_STATUS.md). اقرأ [القرار المعتمد](DECISIONS.md) عند تغيير عقد، و[سجل التقدم](PROGRESS_HISTORY.md) عند تفسير نتيجة سابقة، و[خارطة الطريق](ROADMAP.md) قبل اختيار خطوة تنفيذ. لا تعامل عبارة «الحالي» داخل لقطة مؤرخة بوصفها الحالة المرجعية. افصل التنفيذ والإثبات والتفويض عند الاستئناف.
+
 ## استئناف المنتج المدمج — 2026-11-28
 
 ابدأ من [الحالة الحالية](CURRENT_STATUS.md) و[سجل دمج Native وDesktop Preview](engineering/desktop-live-catalog-preview-20261128/MAIN_INTEGRATION_20261128.md). أساس التأهيل Offline هو `0a3e97d`. تأهيل هذا الإصدار حيًا لم يُنفّذ؛ راجع أدلة كل حزمة ضمن نطاقها عند استئناف العمل.

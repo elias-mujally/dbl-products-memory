@@ -1,5 +1,13 @@
 # Legacy Intelligence — Product Memory
 
+## الاستئناف بعد الموجات 1–3 — 2026-11-29
+
+ابدأ من [الحالة الحالية](CURRENT_STATUS.md) و[سجل إغلاق الموجات الثلاث](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md). دمج المنتج وتأهيل المضيف موثقان عند [`28bfd803d5b15df2d1e28af5a4b341a678e8eb2d`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/28bfd803d5b15df2d1e28af5a4b341a678e8eb2d). استئناف الموجة الرابعة يبدأ من [خارطة الطريق](ROADMAP.md).
+
+## فهرس الذاكرة
+
+**مدخل القراءة.** [الحالة الحالية](CURRENT_STATUS.md) مرجع الحالة. [AI_HANDOFF](AI_HANDOFF.md) للاستئناف، و[خارطة الطريق](ROADMAP.md) للعمل المقبل، و[القرارات](DECISIONS.md) للسياسات المعتمدة، و[سجل التقدم](PROGRESS_HISTORY.md) للتاريخ، و`engineering/` للتفاصيل والأدلة. المداخل المؤرخة أدناه لقطات تاريخية.
+
 ## نقطة البدء الحالية — 2026-11-28
 
 ابدأ من [CURRENT_STATUS](CURRENT_STATUS.md) و[سجل دمج Native وDesktop Preview في main](engineering/desktop-live-catalog-preview-20261128/MAIN_INTEGRATION_20261128.md). أساس المنتج `0a3e97d` جاهز للتأهيل Offline؛ تأهيله الحي لم يُنفّذ.

@@ -1,5 +1,13 @@
 # Legacy Intelligence — سجل التقدم الموحد
 
+## إغلاق الموجات 1–3 — 2026-11-29
+
+دُمج [PR #51](https://github.com/elias-mujally/dbl-legacy-intelligence/pull/51) عند [`28bfd803d5b15df2d1e28af5a4b341a678e8eb2d`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/28bfd803d5b15df2d1e28af5a4b341a678e8eb2d) ونجح CI قبل الدمج وبعده. تطابقت شجرة الحزمة المؤهلة Offline مع شجرة الدمج. أغلق التحديث 12 نتيجة وحفظ خمس نتائج مؤجلة وحالة NOT_A_DEFECT. راجع [سجل إغلاق الموجات الثلاث](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md) للبصمات وحدود الإثبات. الموجة الرابعة نقطة الاستئناف التالية.
+
+## تأهيل المضيف — 2026-11-28
+
+اكتمل تأهيل الحزمة المبنية من `0a3e97d` على Windows 11 باستخدام بيانات اصطناعية. [النتائج والبصمات وحدود الحزمة](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md).
+
 ## إضافة التقدم — 2026-11-28
 
 - **VERIFIED — دمج المنتج:** PR #49 ثم PR #50 باستخدام Merge Commit. نجح CI على Windows وUbuntu لكل commit دمج، وأصبح `main` عند `0a3e97d` جاهزًا للتأهيل Offline. التأهيل الحي لهذا الإصدار لم يُنفّذ. [معرّفات الدمج وتشغيلات CI](engineering/desktop-live-catalog-preview-20261128/MAIN_INTEGRATION_20261128.md)
