@@ -1,5 +1,15 @@
 # Legacy Intelligence — Current Status
 
+## الحالة المعتمدة — 2026-11-29
+
+| القدرة | Implementation Status | Evidence Status | Authorization Status |
+|---|---|---|---|
+| Native Shared Memory وDesktop Preview | مدمجان بعد الموجات 1–3 في [`28bfd803d5b15df2d1e28af5a4b341a678e8eb2d`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/28bfd803d5b15df2d1e28af5a4b341a678e8eb2d) | CI ناجح على Windows وUbuntu قبل الدمج وبعده. تأهيل Offline اصطناعي على المضيف للحزمة المطابقة. اختبار الضيف والحي لهذا البناء معلقان. | الموجة الرابعة هي نقطة الاستئناف، وتحتاج موافقة تنفيذ منفصلة. |
+| هدف الإصدار التجاري الأول | Desktop مباشر إلى Motakamel Plus مع حفظ محلي. المعاينة الجزئية الحالية في RAM، ورحلة الحفظ وإعادة الفتح من Desktop مؤجلة. | عرض مختبري سابق لحزمة مختلفة، مع بقاء قياس جلسة المنتج غير متحقق. | اعتمد المالك الاتجاه والموجات 1–3. لا تفويض لتشغيل SQL أو VM أو تنفيذ رحلة الحفظ. |
+| الاستيراد الملفي وStage C | الاستيراد الملفي قدرة إضافية مدمجة. S1–S5 مدمجة ضمن عقد قبول اصطناعي. | سجل V1 للملفات يثبت نطاقه المحدود. قبول مصدر ERP حقيقي عبر Stage C غير مؤهل. | أي قبول تشغيلي أو اعتماد مصدر يحتاج تفويضًا مستقلًا. |
+
+[الأدلة المؤرخة والبصمات](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md) · [Stage C](engineering/stage-c-admission/README.md). الأقسام التالية تحفظ نتائج مراحلها التاريخية.
+
 ## الحالة المرجعية للمنتج المدمج — 2026-11-28
 
 **VERIFIED:** دمج PR #49 وPR #50، ونجاح CI بعد كل دمج على Windows وUbuntu. أصبح `main` عند `0a3e97d` **جاهزًا للتأهيل Offline**. **LIVE QUALIFICATION NOT PERFORMED** لهذا الإصدار. [سجل الدمج ونتائج CI](engineering/desktop-live-catalog-preview-20261128/MAIN_INTEGRATION_20261128.md)

@@ -1,5 +1,7 @@
 # ADR-001 — SQL Server عبر Shared Memory وTCP/IP
 
+> **إحالة حالة التنفيذ — 2026-11-29.** اقرأ [الحالة الحالية](../CURRENT_STATUS.md) و[تسلسل التنفيذ بعد 16 نوفمبر](../engineering/post-audit-20261129/EXECUTION_EVIDENCE.md). فقرات حالة التنفيذ أدناه لقطة تاريخية. بقي القرار المقبول بتاريخ 15 نوفمبر وسياقه كما هما.
+
 ## Implementation status clarification — 2026-11-16
 
 **DECIDED:** the dual-transport decision dated 15 November remains unchanged: preserve TCP and PowerShell, explicit transport/helper registration, one acquisition and processing pipeline, least privilege, strict trust checks and no security-failure fallback. This update records implementation progress; it grants no infrastructure or deployment authorization.
