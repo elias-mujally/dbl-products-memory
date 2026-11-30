@@ -1,6 +1,8 @@
 # Legacy Intelligence — Roadmap
 
-## مسار الإصدار التجاري الأول — قرار المالك 2026-11-29
+دُمج تنفيذ رحلة Catalog الدائمة وإعادة التسجيل في [PR #52](https://github.com/elias-mujally/dbl-legacy-intelligence/pull/52) وثبت Offline. يمكن استئناف التأهيل من [المرشح المحدد بالبصمة](engineering/direct-catalog-wave4-20261130/STABILIZATION.md) بعد تفويض تشغيله في البيئة المعتمدة. الموجة الخامسة بانتظار قرار المالك.
+
+## مسار الإصدار التجاري الأول — قرار المالك التاريخي 2026-11-29
 
 1. اكتملت الموجات 1–3. نجح CI بعد دمج المنتج عند [`28bfd803d5b15df2d1e28af5a4b341a678e8eb2d`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/28bfd803d5b15df2d1e28af5a4b341a678e8eb2d)، وتأهلت حزمة مطابقة Offline على المضيف. [الحالة الحالية](CURRENT_STATUS.md) · [سجل إغلاق الموجات الثلاث](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md).
    الموجة الرابعة هي نقطة الاستئناف الرسمية، وترتبط بـDBL-AUD-001 في بند رحلة Desktop والحفظ أدناه. بدء التنفيذ يحتاج تفويض المالك.

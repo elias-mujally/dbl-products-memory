@@ -1,6 +1,8 @@
 # AI Handoff — Legacy Intelligence
 
-## الاستئناف المعتمد بعد الموجات 1–3
+رأس المنتج المدمج للموجة الرابعة هو [`271735e760206d716a6b24f8b5bce8bb7f426732`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/271735e760206d716a6b24f8b5bce8bb7f426732). ابدأ من [الحالة الحالية](CURRENT_STATUS.md) و[سجل التثبيت والدمج](engineering/direct-catalog-wave4-20261130/STABILIZATION.md). تأهيل المرشح Offline مثبت، وتأهيل الضيف والاقتناء الكامل الحي غير منفذين. يتطلب الاختبار الحي تفويضًا مستقلًا للمرشح والمصدر. بدء الموجة الخامسة خارج تفويض الدمج.
+
+## الاستئناف التاريخي بعد الموجات 1–3
 
 استأنف من المنتج عند [`28bfd803d5b15df2d1e28af5a4b341a678e8eb2d`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/28bfd803d5b15df2d1e28af5a4b341a678e8eb2d) و[سجل إغلاق الموجات الثلاث](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md). نقطة الاستئناف الرسمية هي الموجة الرابعة وDBL-AUD-001، رحلة Desktop مباشرة إلى Motakamel Plus مع قبول لقطة وحفظ محلي وتدقيق وإعادة فتح. ابدأ التنفيذ بعد موافقة المالك الخاصة بهذه الموجة. تأهيل الحزمة الحالية اصطناعي على المضيف. تبقى نتائج المختبر السابقة مرتبطة بحزمها.
 

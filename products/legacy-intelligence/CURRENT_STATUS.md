@@ -1,6 +1,12 @@
 # Legacy Intelligence — Current Status
 
-## الحالة المعتمدة — 2026-11-29
+## الموجة الرابعة — الحالة المعتمدة 2026-11-30
+
+دُمجت الموجة الرابعة في [PR #52](https://github.com/elias-mujally/dbl-legacy-intelligence/pull/52) وأصبح أساس المنتج [`271735e760206d716a6b24f8b5bce8bb7f426732`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/271735e760206d716a6b24f8b5bce8bb7f426732). نجح CI على Windows وUbuntu قبل الدمج وبعده. تأهل المرشح الجانبي Offline ببيانات اصطناعية وطابقت شجرته الشجرة المدمجة بعد تسوية نهايات الأسطر في Git. [سجل التثبيت والدمج](engineering/direct-catalog-wave4-20261130/STABILIZATION.md)
+
+يشمل النطاق دليل الأصناف والقبول والحفظ وإعادة الفتح والتحديث والمقارنة واستمرارية التسجيل. أُدمج تنفيذ DBL-AUD-001 وDBL-AUD-015 وثبت Offline. يبقى الإثبات الحي مفتوحًا ويتطلب تفويضًا مستقلاً. [عقد Desktop Direct Catalog](engineering/direct-catalog-wave4-20261130/README.md)
+
+## الأساس التاريخي — 2026-11-29
 
 | القدرة | Implementation Status | Evidence Status | Authorization Status |
 |---|---|---|---|
