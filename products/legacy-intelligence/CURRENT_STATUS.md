@@ -1,5 +1,11 @@
 # Legacy Intelligence — Current Status
 
+## الموجة 5A — الحالة المعتمدة 2026-11-30
+
+دُمجت الموجة 5A في [PR #53](https://github.com/elias-mujally/dbl-legacy-intelligence/pull/53) وأصبح أساس المنتج [de82b403d95ff94b83fbae8b1c44bda8813e5979](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/de82b403d95ff94b83fbae8b1c44bda8813e5979). نجح CI على Windows وUbuntu قبل الدمج وبعده. طابقت ملفات التشغيل مصدر الحزمة الجانبية المؤهلة حيًا. اقتصر اختلاف شجرة الدمج على ملفّي اختبار اصطناعي خارج الأرشيف.
+
+ثبتت رحلة المعاينة والاقتناء والقبول والتحديث وإعادة فتح الرأس ضمن مصدر المختبر المأذون، وثبت التشفير في جلسات القارئ التابعة للتطبيق. تبقى 5B بانتظار تفويض مستقل. تتناول الأقسام التالية نتائج المراحل في تواريخها. [سجل التأهيل والدمج](engineering/wave5a-20261130/README.md)
+
 ## الموجة الرابعة — الحالة المعتمدة 2026-11-30
 
 دُمجت الموجة الرابعة في [PR #52](https://github.com/elias-mujally/dbl-legacy-intelligence/pull/52) وأصبح أساس المنتج [`271735e760206d716a6b24f8b5bce8bb7f426732`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/271735e760206d716a6b24f8b5bce8bb7f426732). نجح CI على Windows وUbuntu قبل الدمج وبعده. تأهل المرشح الجانبي Offline ببيانات اصطناعية وطابقت شجرته الشجرة المدمجة بعد تسوية نهايات الأسطر في Git. [سجل التثبيت والدمج](engineering/direct-catalog-wave4-20261130/STABILIZATION.md)
