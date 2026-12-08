@@ -1,5 +1,11 @@
 # AI Handoff — Legacy Intelligence
 
+## الاستئناف بعد قبول Wave 5B.1
+
+راجع [الحالة الحالية](CURRENT_STATUS.md) لتحديد نسخة التقييم المجمدة، و[سجل الإصدارات](engineering/wave5b1-20261203/RELEASE_EVOLUTION.md) قبل نسبة دليل إلى الحزمة. يبدأ الاستئناف بمراجعة المالك للمرشح 0.2.0.14. تحدد [خطة القبول والتسليم](engineering/wave5b1-20261203/OPERATIONS_AND_HANDOFF.md) شروط التفويض لـ5B.2 وحدود 5C، ويحدد [فهرس الأدلة](engineering/wave5b1-20261203/EVIDENCE_INDEX.json) مكان الإيصالات المحلية وبصماتها. لم يبدأ تأهيل 5B.2 أو 5C.
+
+## الاستئناف التاريخي بعد الموجة الرابعة
+
 رأس المنتج المدمج للموجة الرابعة هو [`271735e760206d716a6b24f8b5bce8bb7f426732`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/271735e760206d716a6b24f8b5bce8bb7f426732). ابدأ من [الحالة الحالية](CURRENT_STATUS.md) و[سجل التثبيت والدمج](engineering/direct-catalog-wave4-20261130/STABILIZATION.md). تأهيل المرشح Offline مثبت، وتأهيل الضيف والاقتناء الكامل الحي غير منفذين. يتطلب الاختبار الحي تفويضًا مستقلًا للمرشح والمصدر. بدء الموجة الخامسة خارج تفويض الدمج.
 
 ## الاستئناف التاريخي بعد الموجات 1–3

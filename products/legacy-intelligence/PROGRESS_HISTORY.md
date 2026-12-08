@@ -1,5 +1,9 @@
 # Legacy Intelligence — سجل التقدم الموحد
 
+## قبول Wave 5B.1 — 7 ديسمبر 2026
+
+أُغلق قبول QA المعزولة للمرشح الداخلي 0.2.0.14 بعد إغلاق تسجيل B وتعطيل المصدر من Desktop. يوثّق [سجل الموجة](engineering/wave5b1-20261203/README.md) المسار من مرشح 5B الأول إلى التأهيل الاصطناعي النهائي، وتحدد [الحالة الحالية](CURRENT_STATUS.md) حدود الاستئناف.
+
 ## إغلاق الموجات 1–3 — 2026-11-29
 
 دُمج [PR #51](https://github.com/elias-mujally/dbl-legacy-intelligence/pull/51) عند [`28bfd803d5b15df2d1e28af5a4b341a678e8eb2d`](https://github.com/elias-mujally/dbl-legacy-intelligence/commit/28bfd803d5b15df2d1e28af5a4b341a678e8eb2d) ونجح CI قبل الدمج وبعده. تطابقت شجرة الحزمة المؤهلة Offline مع شجرة الدمج. أغلق التحديث 12 نتيجة وحفظ خمس نتائج مؤجلة وحالة NOT_A_DEFECT. راجع [سجل إغلاق الموجات الثلاث](engineering/post-audit-20261129/EXECUTION_EVIDENCE.md) للبصمات وحدود الإثبات. الموجة الرابعة نقطة الاستئناف التالية.

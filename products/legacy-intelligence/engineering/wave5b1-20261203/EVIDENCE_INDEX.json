@@ -1,0 +1,743 @@
+{
+  "format": "dbl.product-memory.wave5b.evidence.1",
+  "verificationDate": "2026-12-08",
+  "availability": "local-only",
+  "rootResolution": "Resolve outputs paths from the historical Wave 5B workspace. D:/ paths refer to the Windows QA evidence host.",
+  "roots": {
+    "initial": "outputs/wave5b-20261202",
+    "stabilization": "outputs/wave5b1-20261202",
+    "clean": "outputs/wave5b1-20261204",
+    "closure": "D:/DBL5B1-241207-closure",
+    "builds": "D:/"
+  },
+  "releases": [
+    {
+      "id": "05-r1",
+      "version": "0.2.0.5",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B-241202/release",
+      "receiptSha256": "83691f27bf9eb4de7c86d51e3c9af6a4a982abd7effb06e64deabca546ab9ace",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.5-unsigned-x64.exe",
+      "installerSha256": "9f5306f7841a668bdded136a9fc6bc55c64d8d3980f19e7afa10291a8d0d5e21",
+      "payloadSha256": "cf53715218ccf1936edd9db5e5b50c95c683f17e30847fd738b8222177c7b940",
+      "manifestSha256": "7964007aadab986921637659b0a9fa32cca6c78f2d5af41406d902a5fc441c28",
+      "payloadFiles": 8852,
+      "source": {
+        "root": "initial",
+        "path": "CANDIDATE_SOURCE.json",
+        "fileSha256": "d238be17b4136bd2f1542ef3c23becb9fe89fea47da6dd720e9cbea5f5b7ba9b",
+        "canonicalTreeSha256": "d2547b314b19081881d61d7e19e61416ca85188b58f58cd4bc065fe7e4bd0f76"
+      }
+    },
+    {
+      "id": "05-lifecycle",
+      "version": "0.2.0.5",
+      "qualificationOnly": true,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B-241202/qa-lifecycle",
+      "receiptSha256": "176e370795e7e471a88b06a64df1506b9acab924f23372b20fa7ffcc37391c40",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.5-test-5b0a1202-x64.exe",
+      "installerSha256": "1fc2cc06bc584add534d81c951efeddcf7e31945ea6dff9df63ad6007a8e25ae",
+      "payloadSha256": "bcd3a93de80f61f20064c7bbabf679cfc41aaa22517fb47be24a6c5f2d43ffb6",
+      "manifestSha256": "7964007aadab986921637659b0a9fa32cca6c78f2d5af41406d902a5fc441c28",
+      "payloadFiles": 8852,
+      "source": null
+    },
+    {
+      "id": "05-r2",
+      "version": "0.2.0.5",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B-241202/release-r2",
+      "receiptSha256": "395b364cf8414418581c4c0486a636400ece19ec4b08b17f893f2c0c72435ca1",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.5-unsigned-x64.exe",
+      "installerSha256": "669bd3e37828ef32c12b61646aadb610d5491ebc9346118740beb752ce58301a",
+      "payloadSha256": "d61b015d026b3b160f0a06973861079a5e7ed1fe13b4f578922e4fcf1f273bc7",
+      "manifestSha256": "fa600786ac562de25ffb86c51a003c4d0ae9fb4afdc30efdcfbe8725b643cffc",
+      "payloadFiles": 8852,
+      "source": {
+        "root": "initial",
+        "path": "CANDIDATE_SOURCE_R2.json",
+        "fileSha256": "1d77094ac2b12a742b09b4262e650c7c0900fd0206564e30ee3b6897c61e1a9d",
+        "canonicalTreeSha256": "a12ae9a4c759097d0ab32b45ef95eb7fd48f780b5ae578b04782a8651f8ada3e"
+      }
+    },
+    {
+      "id": "06-initial",
+      "version": "0.2.0.6",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241203/release",
+      "receiptSha256": "791af552a8b4027191c08b0674b6c215431474b8a411ccef23cca0f11adc9e40",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.6-unsigned-x64.exe",
+      "installerSha256": "205eb0012d5337516dc0dca5b5f929169340d3316a8297d340dbbf6690561955",
+      "payloadSha256": "0b8e64af95618eab4e40f05eda058a3eacccc71ad203674dcf10cb38209e09bd",
+      "manifestSha256": "5c2c3500516cb5b5242ea420cf892524130bfaaab6d785a769d32d0237fb9c57",
+      "payloadFiles": 8852,
+      "source": {
+        "root": "stabilization",
+        "path": "CANDIDATE_SOURCE.json",
+        "fileSha256": "a5bb252f04f123cab7ac32a698c56718772f316ba4264b9f1885cf10b3aa05f8",
+        "canonicalTreeSha256": "b58735532059183e93c62f45555c359c8f9eefc86d5d0690fe9f6d4955c46fbf"
+      }
+    },
+    {
+      "id": "06-final",
+      "version": "0.2.0.6",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241203-final/release",
+      "receiptSha256": "79fa7e549c07b09afd584dab68e268cf8d2da6949c7d9ef8b373d189db5993c0",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.6-unsigned-x64.exe",
+      "installerSha256": "e8a6cfb82822d6c2de791e2137befc655fda529ef9b95dbd020fa7efd6247672",
+      "payloadSha256": "d22009e0525fbb5a4cf288169a461555dc605880f47071382c97a78fb1889a1f",
+      "manifestSha256": "248783d633138a6c730e320b5578117d21a97212a65fcb8176d62befe4be1d75",
+      "payloadFiles": 8852,
+      "source": {
+        "root": "stabilization",
+        "path": "CANDIDATE_SOURCE_FINAL.json",
+        "fileSha256": "51ff84f365173a0e38e8253ea47199add9ade25d8c5106570749e624f41ef1b9",
+        "canonicalTreeSha256": "849114b712b59bc345abd9790db3a939d8897f3bca3862c544eb97638278abf5"
+      }
+    },
+    {
+      "id": "06-rc",
+      "version": "0.2.0.6",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241203-rc/release",
+      "receiptSha256": "64d00aa46322bad05e120162b1278c6dc869c7971b859b08444d54835b145e68",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.6-unsigned-x64.exe",
+      "installerSha256": "7df0818e8beafba415f82c2537d2e4ca7dd446202d1d0707080244cb198cd32e",
+      "payloadSha256": "4e2a80c3be42e0f2e8cedf9ec0d9861c41dd2eb6b2d63caebdb6bc53376e7096",
+      "manifestSha256": "37f1a224e9267969fc9255c991fcb24b5037f14222357c80d6234f9a5de12cfa",
+      "payloadFiles": 8852,
+      "source": {
+        "root": "stabilization",
+        "path": "CANDIDATE_SOURCE_RC.json",
+        "fileSha256": "ab47f9046c9713d61ec79ef094a6dee168766f5390c158dd27f8ad24e164f427",
+        "canonicalTreeSha256": "645da2a0b4dfa932deae0bc05a486e4f6749103b43ed6cb3c1df79aa78f7dc91"
+      }
+    },
+    {
+      "id": "07-rc2",
+      "version": "0.2.0.7",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241203-rc2/release",
+      "receiptSha256": "f195ed45c7662e6c7b9592ffadc4d172bc19c7ba83b2dd0e51f9d1a3217b2ba8",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.7-unsigned-x64.exe",
+      "installerSha256": "5ac99dd162abc3f9281e5003e3820a2a30cc1f461fc8d199119533f438cd2adc",
+      "payloadSha256": "7fa22f9bbb94aac3ab755a0d17221d24c08cc8fb25e30246b57b923c13d438de",
+      "manifestSha256": "374e9994175179f245a156193078e7bcf3bcc18aa940d4437650dd67a13c41b8",
+      "payloadFiles": 8852,
+      "source": {
+        "root": "stabilization",
+        "path": "CANDIDATE_SOURCE_RC2.json",
+        "fileSha256": "b9802e88b3ae68ab592dfd49e0c64cb69aa5c6b04debcc4cee21c5ede2fc53b6",
+        "canonicalTreeSha256": "752cf5c57b8bbf3637d33c8570db7f2d8af1aecfbd9abf857b1cb46d51440732"
+      }
+    },
+    {
+      "id": "08-localized",
+      "version": "0.2.0.8",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241204-localized/release",
+      "receiptSha256": "efd1c1f72e67d46f2b9825d116916c61d060ecae23c91b09c15fa9de116c3792",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.8-unsigned-x64.exe",
+      "installerSha256": "5932d7085d373d6049c2097c277d27f280d14100a95cc46e60cea0fa48b22a0a",
+      "payloadSha256": "e6cef5e7ae196e4a82f04d391090d6def0cc415e1bec5584aa903d6ab4321c70",
+      "manifestSha256": "65638cbf5677067aeb90f2d8911ba5dac55664ee428082e9308067b68a496065",
+      "payloadFiles": 8853,
+      "source": {
+        "root": "clean",
+        "path": "CANDIDATE_SOURCE_LOCALIZED.json",
+        "fileSha256": "ce5060ff4883d4723814f418f6425fed990f0e65b6b7ace2ef06d8b681d1c747",
+        "canonicalTreeSha256": "87495c49ac3475964fd0b333de7cca186c6abfd2d84f69651d258d71928d1a5c"
+      }
+    },
+    {
+      "id": "09-shortpath",
+      "version": "0.2.0.9",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241204-shortpath/release",
+      "receiptSha256": "5caad189f8e7feef27684b65fa10c37885d7993fe7df2a61fd2a882cc0a51819",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.9-unsigned-x64.exe",
+      "installerSha256": "147fd918d59a47a0908babe2e99a5e90df68b76a79fbf0f698e24ce9f4ab741c",
+      "payloadSha256": "88dfb2f83f8494b6e7aa3e4846932e673c6cce66f32013f08b66c3856483921a",
+      "manifestSha256": "65638cbf5677067aeb90f2d8911ba5dac55664ee428082e9308067b68a496065",
+      "payloadFiles": 8853,
+      "source": {
+        "root": "clean",
+        "path": "CANDIDATE_SOURCE_INSTALLER_SHORTPATH.json",
+        "fileSha256": "64ffb4aa7bf384e6bcb018a5501cf989278c081443f975e7e98f173f223c99e9",
+        "canonicalTreeSha256": "98dd4794e5052207f3d07e80cebaec0de0d508fb6ddaac7d8250de8f11a1704f"
+      }
+    },
+    {
+      "id": "10-upgrade",
+      "version": "0.2.0.10",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241204-upgrade/release",
+      "receiptSha256": "ef763400862b4c929bf07ee57c611b540410edb7d59697033e41f8f810c179a2",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.10-unsigned-x64.exe",
+      "installerSha256": "3ef72b1f14e8cadd11fe502052dfb76adb9ce0802d0bdb135d29c5d468e94dd8",
+      "payloadSha256": "83e13bb309a783e01ab1b61110bd722294c988ad6590e5bf85da70eb19a2316e",
+      "manifestSha256": "65638cbf5677067aeb90f2d8911ba5dac55664ee428082e9308067b68a496065",
+      "payloadFiles": 8853,
+      "source": {
+        "root": "clean",
+        "path": "CANDIDATE_SOURCE_INSTALLER_UPGRADE.json",
+        "fileSha256": "08d965c4564be64d2c870d257f73325fc35694f7425b77e26e4a5ce723e9daec",
+        "canonicalTreeSha256": "2e0b7a2804e5708f01581edac5cfa382249dd5c3119075afc1ec6c7d55bafad2"
+      }
+    },
+    {
+      "id": "11-catalog-copy",
+      "version": "0.2.0.11",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241205-catalog-copy/release",
+      "receiptSha256": "c8ac5b029e2dcb0892e47f0d948121f6762d929efbfe2178250b0f2e034f8111",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.11-unsigned-x64.exe",
+      "installerSha256": "5124842e7a85188c98800401fbaf814fe8a05154e1da5c64cb785e9db83da3c4",
+      "payloadSha256": "2e73b75f4911231294779aecda597980f1054a3711f8c55ccc186a6f51f89a5b",
+      "manifestSha256": "804a0f5f3ff3644820134bfa2857d428439e878f4b6431d51035a5e87b761289",
+      "payloadFiles": 8853,
+      "source": {
+        "root": "clean",
+        "path": "CANDIDATE_SOURCE_CATALOG_COPY.json",
+        "fileSha256": "9bd9bde4b84b8838c896fdba0592e9b2b5b9f02b8e422e2e1579b798cb9a6adb",
+        "canonicalTreeSha256": "1ce1ff8ca98af005f08dd21ccb00b5d5f52b1ea062fc3be05b58f451cdac3268"
+      }
+    },
+    {
+      "id": "12-final",
+      "version": "0.2.0.12",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241205-final/release",
+      "receiptSha256": "7e0a802b5cae390d3c6c1cb88d7935dd6e0b9684a0a80a49ea728c437427f2bb",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.12-unsigned-x64.exe",
+      "installerSha256": "00e35d66530c8057b7dbf156383b55064a9bf0c2c9742dda150736f303ce8457",
+      "payloadSha256": "8fcdce0a71013a7a029f464ab29ac04cfbadd64b1ef00e5bc08a030099d6ecd8",
+      "manifestSha256": "013664ab1e2217511d1d803a78b057e97e8cec5bab1169195b82be79ba23441c",
+      "payloadFiles": 8853,
+      "source": {
+        "root": "clean",
+        "path": "CANDIDATE_SOURCE_SUPPORT_CANCELLATION.json",
+        "fileSha256": "db14a9fd3b99395223b2304cd7a6ff88ac8424bc09d67a19214cb5e7e560348b",
+        "canonicalTreeSha256": "4295f9269b8cce92d8c4b36096b5aef2b7cbb3e7d4f6a1ddd0737385145c5d00"
+      }
+    },
+    {
+      "id": "13-inspector",
+      "version": "0.2.0.13",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241206-inspector/release",
+      "receiptSha256": "cfaa6da839983a72610214f9c7ac5d7a20fcbbb19c049e2c9eec94f342212cbb",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.13-unsigned-x64.exe",
+      "installerSha256": "ca0a0a1d20177df1fc89ec9e5a5098a798371f4625d30273873f00ad35753a29",
+      "payloadSha256": "c1c56aba36f39a53078381859307878de097617e10f83e22199ebac996df7ab4",
+      "manifestSha256": "ac7b0e9cfb2e4e7276a8c55e0ddf02124f2c7647f4847c0ac78fa19b47b1f15c",
+      "payloadFiles": 8853,
+      "source": {
+        "root": "clean",
+        "path": "CANDIDATE_SOURCE_INSPECTOR_LANGUAGE.json",
+        "fileSha256": "bcdd09c695a11a42870d8da83769be09aadd1946831b20fa3cf654eaf90b2c51",
+        "canonicalTreeSha256": "2001547482b30505eeafc891b0327b452edc06b2330e987642c1f391a16449c3"
+      }
+    },
+    {
+      "id": "14-frozen",
+      "version": "0.2.0.14",
+      "qualificationOnly": false,
+      "signed": false,
+      "distributionAuthorized": false,
+      "root": "builds",
+      "directory": "DBL5B1-241207-closure/release",
+      "receiptSha256": "bc62779ea5d23c84907b51fd6ecfd15b9bfa2cde1a1c11d9d9ae7036c3029bf4",
+      "installer": "DBL-Legacy-Intelligence-0.2.0.14-unsigned-x64.exe",
+      "installerSha256": "2f21f016ffc8b4e422ea6e32a81c1b07484a35e7527728abe6d589661a4a7ecd",
+      "payloadSha256": "9b9577c1606f4d2c326af68554c5493fe6bb08378edc8c8293d4f2aef0c808b3",
+      "manifestSha256": "8911b33d4e65599f90087333f330978a0fd2d0821eff2e4b311ee223f9951b18",
+      "payloadFiles": 8853,
+      "source": {
+        "root": "clean",
+        "path": "CANDIDATE_SOURCE_CLOSURE_0214.json",
+        "fileSha256": "15da35e284039267d723bd2f3a9c7e626ff82daf5f79d84d2afff8e3c410fd87",
+        "canonicalTreeSha256": "6b0880fdc4837926461715c7cc84f4e75a25b1bae826123f0466a85a85211a1c"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "root": "clean",
+      "path": "CLEAN_ACCEPTANCE_MATRIX_20261207_AR.md",
+      "sha256": "9c8655ac714da946f76dc9531d6bc49d0085d709e17ab636ff288a72bd4cfd5d",
+      "bytes": 8380
+    },
+    {
+      "root": "clean",
+      "path": "CLEAN_ACCEPTANCE_MATRIX_AR.md",
+      "sha256": "68b476cf5806429a99a5be8e9993b72dc5de03307efb7bedf47f70c0c33811d7",
+      "bytes": 8456
+    },
+    {
+      "root": "clean",
+      "path": "CLEAN_ACCEPTANCE_PROGRESS_AR.md",
+      "sha256": "6e0a0a0bf03d8ce35740e876433da757f4c06e521a9db62c7da0d9f6eee0a5f3",
+      "bytes": 31809
+    },
+    {
+      "root": "clean",
+      "path": "CLEAN_ACCEPTANCE_RESUME_20261207_AR.md",
+      "sha256": "5f3516841d1e571c0ff2fd61f50364e788b0534a14f9fa5736039bc06c0c7c22",
+      "bytes": 11984
+    },
+    {
+      "root": "clean",
+      "path": "CLEAN_GUEST_NATIVE_SQLITE_CORRELATION_V2.json",
+      "sha256": "cabf27fe5bbd2ddbbc3e07c2460481bec7a87fa5a0b94570e5f3480e1f6270bd",
+      "bytes": 3616
+    },
+    {
+      "root": "clean",
+      "path": "CLEAN_SYNTHETIC_SQL_COVERAGE_AR.md",
+      "sha256": "fe76b8c7a26105c58ed14f67c6fe80c7f8c6ee873ea222d2f5335e9c345c1669",
+      "bytes": 12521
+    },
+    {
+      "root": "clean",
+      "path": "CLEAN_SYNTHETIC_SQL_V3_bcc0ce87d7764da8a77188bdba94f471.jsonl",
+      "sha256": "cdacbcfeb6ec24963a4c874fd2ccb726d2059e60bde598f4ff5fa15a3ace804b",
+      "bytes": 1083
+    },
+    {
+      "root": "clean",
+      "path": "EVIDENCE_INDEX_CLEAN_RESUME_20261207.json",
+      "sha256": "998c8ca0f317b44752ac9e81ce55fe5f109c00a7777c6cc4b84e54e07189d3f7",
+      "bytes": 16336
+    },
+    {
+      "root": "clean",
+      "path": "FLAKE_CAUSE_AR.md",
+      "sha256": "10053fe7d231eb3146461305373864b33dec3e4751f05f5c216079d408c07c81",
+      "bytes": 13016
+    },
+    {
+      "root": "clean",
+      "path": "INSTALLER_CATALOG_COPY_DELTA.json",
+      "sha256": "aa50ca0f3587d558563bd5291aa7dbe5ff089ebb668c5bd2febd42d281d06c9c",
+      "bytes": 818
+    },
+    {
+      "root": "clean",
+      "path": "INSTALLER_FINAL_QA_VERIFICATION.json",
+      "sha256": "b819c1675a08c90231cd9e2126f7d19451d2d69144029e1742b2885821c94a3c",
+      "bytes": 1154
+    },
+    {
+      "root": "clean",
+      "path": "INSTALLER_INSPECTOR_QA_VERIFICATION.json",
+      "sha256": "657b2743756a3187c8fbe7792e9d8ded423602d3dee02e9ed1834eab9a6dd913",
+      "bytes": 717
+    },
+    {
+      "root": "clean",
+      "path": "INSTALLER_SHORTPATH_RELEASE_VERIFICATION.json",
+      "sha256": "7d9ad61d2b81c68ca265488422f735104b86d5755b0ab5f08d6071f20b687c1d",
+      "bytes": 775
+    },
+    {
+      "root": "clean",
+      "path": "INSTALLER_UPGRADE_RELEASE_VERIFICATION.json",
+      "sha256": "336b77331a6293e42e843f15fcc908910378520275dff4e4c4bea2c318769f25",
+      "bytes": 936
+    },
+    {
+      "root": "clean",
+      "path": "QA_INSTALLER_FAULT_MATRIX_V1.md",
+      "sha256": "95b5a316c413226c2865e923fdabaed85f0189a429ae8dd53d7a9970365ab94e",
+      "bytes": 5764
+    },
+    {
+      "root": "closure",
+      "path": "ARTIFACT_IMPACT_0214.json",
+      "sha256": "3057f07c5e4d378270144705abc5b3fd796bbe4e81503fb7c0a5aff5d637d451",
+      "bytes": 939
+    },
+    {
+      "root": "closure",
+      "path": "b-closure/QA_0214_B_CLOSURE_VERIFIED.json",
+      "sha256": "ad8d913250c5857b71b6338a5ac92c4bfcee7bd1b38ce2fd18ea98bb5397434b",
+      "bytes": 1407
+    },
+    {
+      "root": "closure",
+      "path": "b-closure/QA_A_FINAL_2f6e8b9835dd421fa30425588e1e50e1.jsonl",
+      "sha256": "7f5687a231962547eb49394708d3daf96adaac8d7fff20ff4c7f51696ae6d3a8",
+      "bytes": 9196
+    },
+    {
+      "root": "closure",
+      "path": "b-closure/QA_B_FINAL_2ec818a751d3429981d28188b4bb7e2d.jsonl",
+      "sha256": "9918977c9d3a11af01a231c755154658a4fd2e84de70f2ac1ee23baae1e8730b",
+      "bytes": 23558
+    },
+    {
+      "root": "closure",
+      "path": "FINAL_EVIDENCE_INDEX_ROTATION_RESUME.json",
+      "sha256": "cd18d025cecdfb562c5a1b5a1843bff6ba4bd09663e46ccfbf3182e099f71a7e",
+      "bytes": 4562
+    },
+    {
+      "root": "closure",
+      "path": "FINAL_EVIDENCE_INDEX.json",
+      "sha256": "119af001bdd2f7dc9fa4a006c8efc90620e6269fc9c12e34659c0bf33ba9720e",
+      "bytes": 7684
+    },
+    {
+      "root": "closure",
+      "path": "maintenance/ROTATION_PS51_OFFLINE_KEY_TEST.json",
+      "sha256": "d73effcedcb1dcccbddf76cfe3d81dd46b0cd10bc71fe8435c13c74201f18c8b",
+      "bytes": 430
+    },
+    {
+      "root": "closure",
+      "path": "QA_0214_LIVE_CORRELATION.json",
+      "sha256": "b307759e88774e5db39348494ee660aca798f4e0829884fa8cd2abbe68b0e0b0",
+      "bytes": 1897
+    },
+    {
+      "root": "closure",
+      "path": "QA_0214_NEGATIVE_CASES_VERIFIED.json",
+      "sha256": "72ab2df618e929415d9af6ad5f1ef38a84f817187d3329bda8fee5048ce14df0",
+      "bytes": 1470
+    },
+    {
+      "root": "closure",
+      "path": "QA_0214_ROTATED_ACQUISITION_CORRELATION.json",
+      "sha256": "8b5f15a265edcf3eb7ba7ab3cd57680cf9bbaf764cd1f0a046b256500bb0bec0",
+      "bytes": 1084
+    },
+    {
+      "root": "closure",
+      "path": "WAVE5B1_FINAL_ACCEPTANCE_MATRIX_AR.md",
+      "sha256": "02679ed1a667a8a0de60925ba4b064e120d4935e6221a3f137c47a1c66ae0ff2",
+      "bytes": 12418
+    },
+    {
+      "root": "closure",
+      "path": "WAVE5B1_FINAL_CLOSURE_AR.md",
+      "sha256": "e0f2459e5294c8b44144aa9bda4e01c38444ada9617f190753292bf1549a845b",
+      "bytes": 4715
+    },
+    {
+      "root": "closure",
+      "path": "WAVE5B1_FINAL_EVIDENCE_INDEX.json",
+      "sha256": "e9f880a6968e381ec650a8ede5ab7bf8bf96fb27d3c14f80981918709436a421",
+      "bytes": 4493
+    },
+    {
+      "root": "initial",
+      "path": "ACCEPTANCE_AND_HANDOFF_AR.md",
+      "sha256": "5dd201dccc29dae81f398b8ff9b6bf453149af343a70d442456936afce28c555",
+      "bytes": 5741
+    },
+    {
+      "root": "initial",
+      "path": "ARCHITECTURE_AND_CUSTOMER_GAPS_AR.md",
+      "sha256": "8af297036144434da0e96bcad96459146c840ecee1ee16b111aaa56bc7b3fc21",
+      "bytes": 6808
+    },
+    {
+      "root": "initial",
+      "path": "CHANGE_INVENTORY_AND_PRESERVATION.json",
+      "sha256": "8dccbe6eb284b98ca06a8d35d9131b93dac77f41b6b333a5772a476317d1068c",
+      "bytes": 5732
+    },
+    {
+      "root": "initial",
+      "path": "CUSTOMER_INSTALLER_SUPERSEDED.md",
+      "sha256": "d1b4de79e39bf0dd3e38a5883838fd44d336f35f60394a739ab15192eb9dd53e",
+      "bytes": 5922
+    },
+    {
+      "root": "initial",
+      "path": "EVIDENCE_INDEX.json",
+      "sha256": "e80524320b52b2c768ff5572b53f3ff046b2928bd9e87362eab5b3ff31aa92e1",
+      "bytes": 5817
+    },
+    {
+      "root": "initial",
+      "path": "EXECUTIVE_REPORT_AR.md",
+      "sha256": "3fbab14803c03eb54e838040ade51eac839645b108df69640462863d5fd9c510",
+      "bytes": 6812
+    },
+    {
+      "root": "initial",
+      "path": "FINAL_CAPSULE_VERIFICATION.json",
+      "sha256": "89bde9be7f6905fd1a2538b05f722d0113ab2479c9c461a39ee7709f35d199f6",
+      "bytes": 2358
+    },
+    {
+      "root": "initial",
+      "path": "ISOLATED_WINDOWS_QUALIFICATION_AR.md",
+      "sha256": "aacceff9ca38c9b994e3f9d3a8b654a0191e7e498bd3dac0c9210730b63ff9ed",
+      "bytes": 8420
+    },
+    {
+      "root": "initial",
+      "path": "UBUNTU_REGRESSION_VERIFICATION.json",
+      "sha256": "ef82aa75d9a12c605952d19bdfb74f67e18c91b635da62960c0b40a92ea632a0",
+      "bytes": 46
+    },
+    {
+      "root": "stabilization",
+      "path": "CLEAN_ACCEPTANCE_AND_WAVE5B2_AR.md",
+      "sha256": "ceba6513b98541a30d03c92542cf12c50f8fae1c54f637b4d574ddb47d579441",
+      "bytes": 7435
+    },
+    {
+      "root": "stabilization",
+      "path": "CLEAN_WINDOWS_EXECUTION_20261203_AR.md",
+      "sha256": "9e1867c9cb2da568aee196b849efb8d64e5d69b9c2385a7ad74bb8b80ce085da",
+      "bytes": 2738
+    },
+    {
+      "root": "stabilization",
+      "path": "CLEAN_WINDOWS_SETUP_RUNBOOK_AR.md",
+      "sha256": "90bbde7ec09dcf72f1f88bf9094311dd3a67f8b44a23799ff071f51281b92f35",
+      "bytes": 4491
+    },
+    {
+      "root": "stabilization",
+      "path": "EVIDENCE_INDEX_RC2.json",
+      "sha256": "c862367c33a973b2568d0a0d7daa16e5ccce0e90d3ec87bc8fbc4efd6775fff0",
+      "bytes": 12738
+    },
+    {
+      "root": "stabilization",
+      "path": "INDEPENDENT_STABILIZATION_REVIEW_AR.md",
+      "sha256": "2decf0487aa406746b823a983a2afeacdc975ee6b254b4371704d0c900cb2dc0",
+      "bytes": 6760
+    },
+    {
+      "root": "stabilization",
+      "path": "INSTALLER_5B1_REVIEW_AR.md",
+      "sha256": "6bec5784eeb72e4fc2941df211e965e488ff41f74de79d4d6792efd5ef50bab8",
+      "bytes": 5798
+    },
+    {
+      "root": "stabilization",
+      "path": "PREFERENCES_REVIEW_ADDENDUM_AR.md",
+      "sha256": "728b142b40788f381a6614934a8c2f93dfdaedc63fdd8e6968d5b9fd8e862127",
+      "bytes": 3840
+    },
+    {
+      "root": "stabilization",
+      "path": "RC_TO_RC2_SCOPE.json",
+      "sha256": "54c1eeed1b483382f3141b65b2f531e52718374ed82201f91f41929619bc897e",
+      "bytes": 382
+    },
+    {
+      "root": "stabilization",
+      "path": "REGRESSION_TEST_RESULTS_RC2.json",
+      "sha256": "e250c4717019e5373244db54541d727523aeb8cd27fe1306326659a3e1db8b15",
+      "bytes": 4467
+    },
+    {
+      "root": "stabilization",
+      "path": "REPORT_WAVE5B1_AR.md",
+      "sha256": "3b1d0d5c662f048cfbfc3346777ecd44ae1baf9f14856eda349ac03d82282c46",
+      "bytes": 16686
+    },
+    {
+      "root": "stabilization",
+      "path": "SQL_SERVER_COMPATIBILITY_AR.md",
+      "sha256": "286db5fe6f11abbe312e077787917f148a0487aacfe4fe17bbcc75445808a232",
+      "bytes": 13659
+    },
+    {
+      "root": "stabilization",
+      "path": "STARTUP_EXTENSION_INDEPENDENT_REVIEW_AR.md",
+      "sha256": "95ee00ad1c9fc281d24b766e13889c7ecbfff967c2821b38bc220c70746d01d1",
+      "bytes": 4585
+    },
+    {
+      "root": "stabilization",
+      "path": "SYNTHETIC_SQL_SPEC_AR.md",
+      "sha256": "c8f80a8b29942514627f2952ab6260d11a8f629891a9fe6ea2a3adc87909aad5",
+      "bytes": 3311
+    },
+    {
+      "root": "stabilization",
+      "path": "TEST_SCOPE_AR.md",
+      "sha256": "454508a6c5ac03150c3088ef0ade8f7a8081dabbcfab4a51c1e6bac2e8e4b114",
+      "bytes": 3973
+    },
+    {
+      "root": "initial",
+      "path": "FINAL_INSTALLER_HOST_LIFECYCLE.json",
+      "sha256": "54a40c8769f060b986a9370b83635e1e10051eef66a4017d087b1a98a4d2c33f",
+      "bytes": 927
+    },
+    {
+      "root": "initial",
+      "path": "PACKAGED_ELECTRON_NO_SOURCE_R2.json",
+      "sha256": "8725285cd5214a1526090b7205013bf5495027998454d19e99f257142105c9cd",
+      "bytes": 788
+    },
+    {
+      "root": "stabilization",
+      "path": "INSTALLER_FAULTS_R2_CORE.json",
+      "sha256": "e2a71d82685b0614a0528869954aed8e19e5795acc81a34701f7b52778d79270",
+      "bytes": 961
+    },
+    {
+      "root": "stabilization",
+      "path": "INSTALLER_FAULTS_5B1_CORE.json",
+      "sha256": "8b93f39c5f75cdc7da0ed38d8b29242f99c533b712de125f4182dd87d1e2c31c",
+      "bytes": 960
+    },
+    {
+      "root": "stabilization",
+      "path": "INSTALLER_STAGING_5B1_NEGATIVE.json",
+      "sha256": "40f55d73d683c1736c9b2faf4f72790d2986c5d38611b53dc73715d565f31724",
+      "bytes": 564
+    },
+    {
+      "root": "stabilization",
+      "path": "PACKAGED_STARTUP_PROBE_RC.json",
+      "sha256": "80bd31fafa9f1c56981b7f7406196e41c3b352b2317b29020f9ee1103170efb7",
+      "bytes": 317
+    },
+    {
+      "root": "stabilization",
+      "path": "PACKAGED_SYNTHETIC_DIRECT_RC2.json",
+      "sha256": "dc8cbea586b5bcd1ff987bfc5dcf04d5a4b6cca03bd10b8b56674651263a8e17",
+      "bytes": 2379
+    },
+    {
+      "root": "stabilization",
+      "path": "LOCAL_CAPACITY_RC.json",
+      "sha256": "d18f2163b481fa4eb9ef848eee47eba35e4dd3a8275b494bce17ae62beb6d62f",
+      "bytes": 1569
+    },
+    {
+      "root": "stabilization",
+      "path": "CLEAN_VM_FIRST_BOOT_20261203.json",
+      "sha256": "deeff3bc40eb837c0fee97cf0fc98bcafe48f81c6374b9a21a8b8a29379a4a99",
+      "bytes": 6521
+    },
+    {
+      "root": "stabilization",
+      "path": "CLEAN_VM_SETUP_VISIBLE_20261203.json",
+      "sha256": "e7854e53e7f679791bacb878556f118256c9227c58162dc2c450d417928b3314",
+      "bytes": 602
+    },
+    {
+      "root": "clean",
+      "path": "INSTALLER_SHORT_PATH_RUNTIME_REGRESSION.json",
+      "sha256": "8efb58f88e3f44e8853a0a71f13a6af21d51ff2df561f12a8ffb4b992716d145",
+      "bytes": 995
+    },
+    {
+      "root": "clean",
+      "path": "SYNTHETIC_SQL_BUILDER_REGRESSION.json",
+      "sha256": "9b8f7c397bf110447eb5fd50203c991d7a487f072ac1a9631667e54df24d1881",
+      "bytes": 2034
+    },
+    {
+      "root": "clean",
+      "path": "CLEAN_GUEST_FRAMEWORK_REBOOT.json",
+      "sha256": "3a88685c3d8f20cc166cf64e0cf8313811c1f24dcea2e92bd3caa960b78e29b4",
+      "bytes": 371
+    },
+    {
+      "root": "closure",
+      "path": "QA_AUTHENTICATION_WITNESS_20261207.jpg",
+      "sha256": "a061a0270a36bf989a0cbbbcacc970bef9db5f02ea2f46ba038fd7b6158debf5",
+      "bytes": 93403
+    },
+    {
+      "root": "closure",
+      "path": "QA_0214_OLD_CREDENTIAL_PRESERVATION.json",
+      "sha256": "6aa2493ac01622b73500b6c6b919c711eea865c721707493230c212cddf3a644",
+      "bytes": 576
+    },
+    {
+      "root": "closure",
+      "path": "maintenance/CLEAN_MAINTENANCE_1c50dc9cc27c40e0999a2d694d38c59f.jsonl",
+      "sha256": "b3550c2474f3b53064f929c6040009242e7c5ce22338ff37497893b91775bf90",
+      "bytes": 58060
+    },
+    {
+      "root": "closure",
+      "path": "maintenance/CLOSURE_ROTATION_WORKER_370cf6ab2f2d4a98b1f75d1dab75a1ab.jsonl",
+      "sha256": "fe5729ed3f9691ed78b7647856379aac3c8ffd7001e1d3721b47081cf8059ab2",
+      "bytes": 2423
+    },
+    {
+      "root": "closure",
+      "path": "CANDIDATE_BUILD_CLOSURE_0214.json",
+      "sha256": "96635f53c3770576ac03b858007dabd95110d80bff6caedcf73ef6a01f21f0fc",
+      "bytes": 9062
+    },
+    {
+      "root": "closure",
+      "path": "CANDIDATE_BUILD_CLOSURE_0214.json.native-reuse.json",
+      "sha256": "d3b266adad5cffd63206ca53e254c640670460a5b3dd7f08c631ce90f47ba36a",
+      "bytes": 1276
+    }
+  ],
+  "indexedChecks": [
+    {
+      "root": "closure",
+      "path": "WAVE5B1_FINAL_EVIDENCE_INDEX.json",
+      "entriesVerified": 23
+    },
+    {
+      "root": "closure",
+      "path": "FINAL_EVIDENCE_INDEX_ROTATION_RESUME.json",
+      "entriesVerified": 22
+    },
+    {
+      "root": "closure",
+      "path": "FINAL_EVIDENCE_INDEX.json",
+      "entriesVerified": 39
+    }
+  ]
+}
