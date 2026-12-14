@@ -63,6 +63,16 @@
 
 ---
 
+### 4. DBL Flow (DBL Flow Sales `v0.2.0`)
+
+المجلد: [`products/dbl-flow/`](products/dbl-flow/)
+
+الحالة: منتج تجاري مستقل قائم (Implemented Product — Release Candidate `v0.2.0` Native Edition) في مستودع [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow). اجتاز مراحل `CR-00` حتى `CR-05` الهندسية، وبانتظار `CR-06` (Draft PR)، والتدقيق المستقل `CR-07` من Codex، وبوابات القبول الحي (`Telegram` / `WhatsApp` / `AI`) قبل إصدار `v1.0.0`.
+
+الرؤية: منصة أتمتة مبيعات وعمليات تجارية ذكية بنموذج Single-Tenant Deployment لكل متجر (بدءاً من السوق اليمني والأسواق العربية).
+
+---
+
 ## الهيكل القياسي لكل منتج
 
 كل منتج داخل `products/<product-slug>/` يجب أن يملك على الأقل:
