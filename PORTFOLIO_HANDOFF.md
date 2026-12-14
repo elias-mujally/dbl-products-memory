@@ -26,9 +26,15 @@
 
 ### DBL Square Manager
 
-المجلد: [`products/dbl-square-manager/`](products/dbl-square-manager/)
+ المجلد: [`products/dbl-square-manager/`](products/dbl-square-manager/)
 
 الحالة: مبادرة قيد التطوير؛ التنفيذ خاص، والرؤية النهائية غير محسومة.
+
+### DBL Flow (`DBL Flow Sales v0.2.0`)
+
+المجلد: [`products/dbl-flow/`](products/dbl-flow/)
+
+الحالة: منتج مستقل قائم في [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow) (`main` عند `9fdb90f1b21e4e043dfae2ece98bf48b870e0096` بعد دمج PR #6 `CR-06`) بنسخة `v0.2.0` Native Edition؛ مرشح إصدار تجاري معتمد للتدقيق المستقل `CR-07` من Codex، وبانتظار القبول الحي للقنوات والترخيص النهائي قبل `v1.0.0`.
 
 ## قاعدة مهمة
 
