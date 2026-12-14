@@ -3,7 +3,7 @@
 This workspace is the permanent institutional memory for **DBL Flow** inside Digital Blueprint Lab (`elias-mujally/dbl-products-memory`).
 
 - **Classification (`PRODUCT_MEMORY_GOVERNANCE.md`)**: **Implemented Product** (`Release Candidate v0.2.0 Native Edition`, pre-commercial `v1.0.0`).
-- **Source of Truth Application Repository**: [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow) (`main` verified at [`bb68f5d6dc3945015fc50eab18931b9a0c708469`](https://github.com/elias-mujally/DBL-Flow/commit/bb68f5d6dc3945015fc50eab18931b9a0c708469)).
+- **Source of Truth Application Repository**: [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow) (`main` verified at [`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`](https://github.com/elias-mujally/DBL-Flow/commit/9fdb90f1b21e4e043dfae2ece98bf48b870e0096), approved baseline for `CR-07`).
 - **Product Independence**: DBL Flow is engineered, deployed, and maintained completely independently from `dbl-employee-ai`, `dbl-legacy-intelligence`, and `DBL-Square-Manager`.
 
 ---

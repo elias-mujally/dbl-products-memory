@@ -34,7 +34,7 @@
 
 المجلد: [`products/dbl-flow/`](products/dbl-flow/)
 
-الحالة: منتج مستقل قائم في [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow) (`main` عند `bb68f5d6dc3945015fc50eab18931b9a0c708469`) بنسخة `v0.2.0` Native Edition؛ مرشح إصدار تجاري بانتظار `CR-06` (مراجعة)، و`CR-07` (تدقيق Codex)، والقبول الحي للقنوات والترخيص النهائي.
+الحالة: منتج مستقل قائم في [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow) (`main` عند `9fdb90f1b21e4e043dfae2ece98bf48b870e0096` بعد دمج PR #6 `CR-06`) بنسخة `v0.2.0` Native Edition؛ مرشح إصدار تجاري معتمد للتدقيق المستقل `CR-07` من Codex، وبانتظار القبول الحي للقنوات والترخيص النهائي قبل `v1.0.0`.
 
 ## قاعدة مهمة
 

@@ -19,10 +19,10 @@ Use this file to resume work on **DBL Flow** accurately without depending on pri
 ## Engineering Baseline Snapshot
 
 - **Primary Codebase**: `https://github.com/elias-mujally/DBL-Flow`
-- **Last Verified `main` Merge**: PR #5 (`CR-05` Production Deployment Qualification + Closure Hardening) merged `2026-12-14T04:07:45Z` at [`bb68f5d6dc3945015fc50eab18931b9a0c708469`](https://github.com/elias-mujally/DBL-Flow/commit/bb68f5d6dc3945015fc50eab18931b9a0c708469).
+- **Last Verified `main` Merge**: PR #6 (`CR-06` Documentation, Licensing, Compliance, Customer Guides & CR-07 Audit Prep) merged into `DBL-Flow/main` at [`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`](https://github.com/elias-mujally/DBL-Flow/commit/9fdb90f1b21e4e043dfae2ece98bf48b870e0096) (`5/5` CI green on post-merge run [`49293961232`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49293961232)).
+- **Approved Baseline Commit for Independent Audit (`CR-07`)**: [`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`](https://github.com/elias-mujally/DBL-Flow/commit/9fdb90f1b21e4e043dfae2ece98bf48b870e0096).
 - **Database Migrations Current Range**: `002_dbl_flow_sales_mvp.sql` through `011_cr04_whatsapp_channel.sql`.
-- **In-Progress CR-06 Deliverable**: Branch `feature/cr-06-documentation-licensing-memory` (DBL Flow docs, SBOM/notices, provider compliance, bilingual customer guides, CR-06.6 register, CR-07 Codex prep bundle) + this Draft PR in `dbl-products-memory`. Neither CR-06 PR may be merged without Founder approval.
-- **Next Scheduled Milestone**: Founder review of CR-06 → Independent Engineering Audit **`CR-07`** by **Codex** (`DBL-Flow/docs/audit/cr07-codex-audit-evidence-package.md`).
+- **Next Scheduled Milestone**: Independent Engineering Audit **`CR-07`** by **Codex** starting from `9fdb90f1b21e4e043dfae2ece98bf48b870e0096` ([`DBL-Flow/docs/audit/cr07-codex-audit-evidence-package.md`](https://github.com/elias-mujally/DBL-Flow/blob/main/docs/audit/cr07-codex-audit-evidence-package.md)).
 
 ---
 

@@ -67,7 +67,7 @@
 
 المجلد: [`products/dbl-flow/`](products/dbl-flow/)
 
-الحالة: منتج تجاري مستقل قائم (Implemented Product — Release Candidate `v0.2.0` Native Edition) في مستودع [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow). اجتاز مراحل `CR-00` حتى `CR-05` الهندسية، وبانتظار `CR-06` (Draft PR)، والتدقيق المستقل `CR-07` من Codex، وبوابات القبول الحي (`Telegram` / `WhatsApp` / `AI`) قبل إصدار `v1.0.0`.
+الحالة: منتج تجاري مستقل قائم (Implemented Product — Release Candidate `v0.2.0` Native Edition) في مستودع [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow) (`main` عند `9fdb90f1b21e4e043dfae2ece98bf48b870e0096`). أتمّ مراحل `CR-00` حتى `CR-06` الهندسية والتوثيقية ومدموج في `main`، وبانتظار التدقيق المستقل `CR-07` من Codex وبوابات القبول الحي (`Telegram` / `WhatsApp` / `AI`) والترخيص النهائي قبل إصدار `v1.0.0`.
 
 الرؤية: منصة أتمتة مبيعات وعمليات تجارية ذكية بنموذج Single-Tenant Deployment لكل متجر (بدءاً من السوق اليمني والأسواق العربية).
 

@@ -13,5 +13,5 @@ Mirrors [`DBL-Flow/docs/release/commercial-release-readiness-register.md`](https
 | 7 | Independent Engineering Audit (`CR-07`) | `NOT STARTED` | Codex CR-07 audit has not yet run (prep package submitted in CR-06). |
 | 8 | Pilot Store Acceptance | `NOT STARTED` | First live merchant pilot onboarding & sign-off pending. |
 | 9 | Licensing Approval | `NOT STARTED` | Third-party CycloneDX SBOM & risk inventory complete (zero copyleft/restricted app runtime deps; n8n excluded); Founder/legal EULA & DPA approval pending. |
-| 10 | Customer Documentation | `PASS` | Bilingual Store Owner & Admin guides (`AR`/`EN`) + Onboarding Checklist created in CR-06 (awaiting PR merge approval). |
+| 10 | Customer Documentation | `PASS` | Bilingual Store Owner & Admin guides (`AR`/`EN`) + Onboarding Checklist merged into `DBL-Flow/main` at [`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`](https://github.com/elias-mujally/DBL-Flow/commit/9fdb90f1b21e4e043dfae2ece98bf48b870e0096). |
 | 11 | Founder Release Approval | `NOT STARTED` | Requires closure of gates 1–10 and Founder approval to tag `v1.0.0`. |

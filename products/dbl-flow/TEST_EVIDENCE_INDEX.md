@@ -18,3 +18,5 @@
 - **CR-04 Post-Merge `main`**: [Run `49161947649`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49161947649) — 5/5 green (`9bac82b4bf4d8fb22979ce53bfe933be6443113d`)
 - **CR-05 PR #5 Closure**: [Run `49209335857`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49209335857) — 5/5 green (`9b87e36cefb4cfd27a9d2c06a22a8fa0141cd198`)
 - **CR-05 Post-Merge `main`**: [Run `49210070517`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49210070517) — 5/5 green (`bb68f5d6dc3945015fc50eab18931b9a0c708469`)
+- **CR-06 PR #6 Closure**: [PR Run `49211174020`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49211174020) & [Push Run `49211167313`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49211167313) — 5/5 green (`24330a70eae672191f2de94fab083310b54549cd`)
+- **CR-06 Post-Merge `main` (Approved CR-07 Audit Baseline)**: [Run `49293961232`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49293961232) — 5/5 green (`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`)
