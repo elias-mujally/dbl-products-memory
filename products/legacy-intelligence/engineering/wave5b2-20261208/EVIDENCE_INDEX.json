@@ -1,0 +1,55 @@
+{
+  "wave": "5B.2",
+  "status": "IN_PROGRESS",
+  "localRoot": "outputs/wave5b2-20261208",
+  "artifacts": [
+    {
+      "path": "82b00dadfbb84703a8c4be8752958c6c/PREPARATION_RESULT.json",
+      "sha256": "3ceb8269184f3ed7aecd15f84ec33779ec2666ff5220dd9b7c844a8f16bcb6d7"
+    },
+    {
+      "path": "34d7110b1f7243d9b471a7bac2139f2f/PREPARATION_RESULT.json",
+      "sha256": "dd1b5072b0d8a6bb9195c53fc515534eb0d864975f466d6d974cf636af529c29"
+    },
+    {
+      "path": "34d7110b1f7243d9b471a7bac2139f2f/GUEST_PREFLIGHT.json",
+      "sha256": "689c7a9dd63b65a1d1c6860d91688876f9d29f6612e234c4dc130e9bad4bcf77"
+    },
+    {
+      "path": "34d7110b1f7243d9b471a7bac2139f2f/STAGED_INSTALLER.json",
+      "sha256": "8a9e388f904ee418a322e7a5a3c4a9d01e5f88b4a01a400bc86591d571876748"
+    },
+    {
+      "path": "customer-guide/DBL-Legacy-Intelligence-Customer-Guide-AR-0.2.0.14.pdf",
+      "sha256": "d122e74f3abd9a19a078eba05058398d3e2b08e67b20d1251de17eb5955b80f8"
+    },
+    {
+      "path": "credential-handoff/CUSTOMER_HANDOFF_GAP_AR.md",
+      "sha256": "92cc6c311e3ff7b7de5463d3317dc5c58209230e8b3c373efa9d73888134f265"
+    },
+    {
+      "path": "credential-handoff/05a46f32b1e34c3987416a76e180d4e6/OBSERVATION_RESULT.json",
+      "sha256": "7e51cabd42713e750420ab320ffbca2f69984e86930993cd0c561630c7ac211a"
+    },
+    {
+      "path": "credential-handoff/local-copy-v1/Guest-ObserveSessions.v2.txt",
+      "sha256": "915694428b2fc873f2f747ec75d0addf518dd9c37eb575a8fa9451ee884168c6"
+    },
+    {
+      "path": "credential-handoff/local-copy-v1/BUILD_RECEIPT.json",
+      "sha256": "3a8e06c8cec46510ff962d7f27f372d078d73e2058ba8e225c2d370d6299c1a7"
+    },
+    {
+      "path": "credential-handoff/local-copy-v1/a416d743ff724036aae33974440c374f/GUEST_WINDOW.json",
+      "sha256": "baee79a40e98f6f58b93e6fbfbea00997c66e95c9aeb17c86b62a501551c9796"
+    },
+    {
+      "path": "credential-handoff/local-copy-v1/a416d743ff724036aae33974440c374f/OBSERVATION_RESULT.json",
+      "sha256": "25c0971e29d7a013922d5a7e0ed6d219cc1f78b1ad39c1f69a790a16ef33c4a9"
+    },
+    {
+      "path": "credential-handoff/local-copy-v1/a416d743ff724036aae33974440c374f/RESULT.json",
+      "sha256": "7316ef86048bb4efbc45170b29d91be486b6bcfe74b2df962a16bbaaa41dc922"
+    }
+  ]
+}
