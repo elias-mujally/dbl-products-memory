@@ -1,6 +1,6 @@
 # Legacy Intelligence — Product Memory
 
-المرجع الحالي هو [حالة Wave 5B.1 والمرشح المجمد](CURRENT_STATUS.md). يربط [السجل الهندسي](engineering/wave5b1-20261203/README.md) تأهيل 5B و5B.1 بالإصدارات والعيوب وأدلة القبول والمرحلة التالية.
+ابدأ من [الحالة الحالية](CURRENT_STATUS.md) و[رحلة العميل الجارية في Wave 5B.2](engineering/wave5b2-20261208/README.md). يظل [سجل 5B.1](engineering/wave5b1-20261203/README.md) مرجع تأهيل المرشح المجمّد في البيئة الاصطناعية.
 
 ## الاستئناف بعد الموجات 1–3 — 2026-11-29
 
