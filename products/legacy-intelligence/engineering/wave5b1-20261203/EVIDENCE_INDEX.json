@@ -25,6 +25,9 @@
       "payloadSha256": "cf53715218ccf1936edd9db5e5b50c95c683f17e30847fd738b8222177c7b940",
       "manifestSha256": "7964007aadab986921637659b0a9fa32cca6c78f2d5af41406d902a5fc441c28",
       "payloadFiles": 8852,
+      "runtimeFiles": 8852,
+      "zipFiles": 8853,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "initial",
         "path": "CANDIDATE_SOURCE.json",
@@ -46,6 +49,9 @@
       "payloadSha256": "bcd3a93de80f61f20064c7bbabf679cfc41aaa22517fb47be24a6c5f2d43ffb6",
       "manifestSha256": "7964007aadab986921637659b0a9fa32cca6c78f2d5af41406d902a5fc441c28",
       "payloadFiles": 8852,
+      "runtimeFiles": 8852,
+      "zipFiles": 8853,
+      "additionalZipFile": "MANIFEST.json",
       "source": null
     },
     {
@@ -62,6 +68,9 @@
       "payloadSha256": "d61b015d026b3b160f0a06973861079a5e7ed1fe13b4f578922e4fcf1f273bc7",
       "manifestSha256": "fa600786ac562de25ffb86c51a003c4d0ae9fb4afdc30efdcfbe8725b643cffc",
       "payloadFiles": 8852,
+      "runtimeFiles": 8852,
+      "zipFiles": 8853,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "initial",
         "path": "CANDIDATE_SOURCE_R2.json",
@@ -83,6 +92,9 @@
       "payloadSha256": "0b8e64af95618eab4e40f05eda058a3eacccc71ad203674dcf10cb38209e09bd",
       "manifestSha256": "5c2c3500516cb5b5242ea420cf892524130bfaaab6d785a769d32d0237fb9c57",
       "payloadFiles": 8852,
+      "runtimeFiles": 8852,
+      "zipFiles": 8853,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "stabilization",
         "path": "CANDIDATE_SOURCE.json",
@@ -104,6 +116,9 @@
       "payloadSha256": "d22009e0525fbb5a4cf288169a461555dc605880f47071382c97a78fb1889a1f",
       "manifestSha256": "248783d633138a6c730e320b5578117d21a97212a65fcb8176d62befe4be1d75",
       "payloadFiles": 8852,
+      "runtimeFiles": 8852,
+      "zipFiles": 8853,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "stabilization",
         "path": "CANDIDATE_SOURCE_FINAL.json",
@@ -125,6 +140,9 @@
       "payloadSha256": "4e2a80c3be42e0f2e8cedf9ec0d9861c41dd2eb6b2d63caebdb6bc53376e7096",
       "manifestSha256": "37f1a224e9267969fc9255c991fcb24b5037f14222357c80d6234f9a5de12cfa",
       "payloadFiles": 8852,
+      "runtimeFiles": 8852,
+      "zipFiles": 8853,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "stabilization",
         "path": "CANDIDATE_SOURCE_RC.json",
@@ -146,6 +164,9 @@
       "payloadSha256": "7fa22f9bbb94aac3ab755a0d17221d24c08cc8fb25e30246b57b923c13d438de",
       "manifestSha256": "374e9994175179f245a156193078e7bcf3bcc18aa940d4437650dd67a13c41b8",
       "payloadFiles": 8852,
+      "runtimeFiles": 8852,
+      "zipFiles": 8853,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "stabilization",
         "path": "CANDIDATE_SOURCE_RC2.json",
@@ -167,6 +188,9 @@
       "payloadSha256": "e6cef5e7ae196e4a82f04d391090d6def0cc415e1bec5584aa903d6ab4321c70",
       "manifestSha256": "65638cbf5677067aeb90f2d8911ba5dac55664ee428082e9308067b68a496065",
       "payloadFiles": 8853,
+      "runtimeFiles": 8853,
+      "zipFiles": 8854,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "clean",
         "path": "CANDIDATE_SOURCE_LOCALIZED.json",
@@ -188,6 +212,9 @@
       "payloadSha256": "88dfb2f83f8494b6e7aa3e4846932e673c6cce66f32013f08b66c3856483921a",
       "manifestSha256": "65638cbf5677067aeb90f2d8911ba5dac55664ee428082e9308067b68a496065",
       "payloadFiles": 8853,
+      "runtimeFiles": 8853,
+      "zipFiles": 8854,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "clean",
         "path": "CANDIDATE_SOURCE_INSTALLER_SHORTPATH.json",
@@ -209,6 +236,9 @@
       "payloadSha256": "83e13bb309a783e01ab1b61110bd722294c988ad6590e5bf85da70eb19a2316e",
       "manifestSha256": "65638cbf5677067aeb90f2d8911ba5dac55664ee428082e9308067b68a496065",
       "payloadFiles": 8853,
+      "runtimeFiles": 8853,
+      "zipFiles": 8854,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "clean",
         "path": "CANDIDATE_SOURCE_INSTALLER_UPGRADE.json",
@@ -230,6 +260,9 @@
       "payloadSha256": "2e73b75f4911231294779aecda597980f1054a3711f8c55ccc186a6f51f89a5b",
       "manifestSha256": "804a0f5f3ff3644820134bfa2857d428439e878f4b6431d51035a5e87b761289",
       "payloadFiles": 8853,
+      "runtimeFiles": 8853,
+      "zipFiles": 8854,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "clean",
         "path": "CANDIDATE_SOURCE_CATALOG_COPY.json",
@@ -251,6 +284,9 @@
       "payloadSha256": "8fcdce0a71013a7a029f464ab29ac04cfbadd64b1ef00e5bc08a030099d6ecd8",
       "manifestSha256": "013664ab1e2217511d1d803a78b057e97e8cec5bab1169195b82be79ba23441c",
       "payloadFiles": 8853,
+      "runtimeFiles": 8853,
+      "zipFiles": 8854,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "clean",
         "path": "CANDIDATE_SOURCE_SUPPORT_CANCELLATION.json",
@@ -272,6 +308,9 @@
       "payloadSha256": "c1c56aba36f39a53078381859307878de097617e10f83e22199ebac996df7ab4",
       "manifestSha256": "ac7b0e9cfb2e4e7276a8c55e0ddf02124f2c7647f4847c0ac78fa19b47b1f15c",
       "payloadFiles": 8853,
+      "runtimeFiles": 8853,
+      "zipFiles": 8854,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "clean",
         "path": "CANDIDATE_SOURCE_INSPECTOR_LANGUAGE.json",
@@ -293,6 +332,9 @@
       "payloadSha256": "9b9577c1606f4d2c326af68554c5493fe6bb08378edc8c8293d4f2aef0c808b3",
       "manifestSha256": "8911b33d4e65599f90087333f330978a0fd2d0821eff2e4b311ee223f9951b18",
       "payloadFiles": 8853,
+      "runtimeFiles": 8853,
+      "zipFiles": 8854,
+      "additionalZipFile": "MANIFEST.json",
       "source": {
         "root": "clean",
         "path": "CANDIDATE_SOURCE_CLOSURE_0214.json",

@@ -1,6 +1,34 @@
 {
   "wave": "5B.2",
-  "status": "IN_PROGRESS",
+  "statusAtCapture": "IN_PROGRESS",
+  "status": "SUSPENDED",
+  "statusAsOf": "2026-12-18",
+  "observationExceptions": [
+    {
+      "attempt": "7e506fd6",
+      "observerOnly": "System.ArgumentException",
+      "receipt": "RESULT",
+      "sha256": "97fd3e63bde0b9453021ac0c154ec95ca27f4e5e8921e65c12f3505a6065fd46"
+    },
+    {
+      "attempt": "92d5374f",
+      "observerOnly": "OBSERVATION_REQUEST_WINDOW_EXPIRED",
+      "receipt": "RESULT",
+      "sha256": "22b3a7106389aeedd42d85fa941a4ad4ae65d2fdbe4e6baf768391fb4092fa09"
+    },
+    {
+      "attempt": "ed40d537",
+      "observerOnly": "OBSERVATION_REQUEST_WINDOW_EXPIRED",
+      "receipt": "RESULT",
+      "sha256": "25088977f3e6440be32408258f0a1e7585f646fc40b2930c402a0f87fe0d67b1"
+    },
+    {
+      "attempt": "65bb8091",
+      "observerOnly": "NO_TERMINAL_RECEIPT",
+      "receipt": "OBSERVER_READY",
+      "sha256": "2226978a4db9aa4670839708569b7c930454a34e04212b244ae2cf2e8f49765d"
+    }
+  ],
   "localRoot": "outputs/wave5b2-20261208",
   "artifacts": [
     {
