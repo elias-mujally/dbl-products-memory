@@ -1,6 +1,6 @@
 # Legacy Intelligence — Product Memory
 
-ابدأ من [الحالة الحالية](CURRENT_STATUS.md) و[رحلة العميل الجارية في Wave 5B.2](engineering/wave5b2-20261208/README.md). يظل [سجل 5B.1](engineering/wave5b1-20261203/README.md) مرجع تأهيل المرشح المجمّد في البيئة الاصطناعية.
+ابدأ من [الحالة الحالية](CURRENT_STATUS.md) و[إغلاق الحفظ والاستعادة](engineering/pcmr-002-20261218/README.md). تبقى [رحلة العميل المعلّقة في Wave 5B.2](engineering/wave5b2-20261208/README.md) رهن إغلاق بوابتي السلامة. يظل [سجل 5B.1](engineering/wave5b1-20261203/README.md) مرجع تأهيل المرشح المجمّد في البيئة الاصطناعية.
 
 ## الاستئناف بعد الموجات 1–3 — 2026-11-29
 
