@@ -1,5 +1,7 @@
 # Multi-Industry Vision Expansion for DBL Legacy Intelligence
 
+> Reference update, 2026-12-18. The historical parent concept named below was renamed in 71bc9a7. Both references resolve to [the market study](MARKET_STUDY_2026-08-21.md).
+
 **Status:** Accepted product-vision expansion, not an MVP scope expansion
 
 **Date:** 2026-08-21
