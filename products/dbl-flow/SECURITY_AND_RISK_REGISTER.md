@@ -1,12 +1,13 @@
 # Security & Risk Register — DBL Flow
 
-## Implemented Security Controls (Verified in Source & CI)
+## Implemented Security Controls (Pending Independent `CR-07.V` Verification for R1–R6)
 
-- **Database Privilege Separation (`009_phase03_5b_1_privilege_hardening.sql`)**: App runtime (`dbl_flow_sales_app`) has DML only on allowed schemas, zero DDL rights, zero write access to `public.dbl_flow_restore_sentinel`, and cannot mutate `audit_events` (`prevent_audit_mutation()` trigger verified in `FI-09` & integration tests).
-- **Network Isolation**: `postgres` (`5432`) and `sales-app` (`3000`) use `expose` only on isolated tenant bridge networks (`dbl_flow_prod_net`); only `caddy` binds `80`/`443` with TLS + HSTS. Behind `cloudflared`, `TRUST_PROXY` hop limits validate `X-Forwarded-For`.
+- **Database Privilege Separation (`009` + `CR-07.R5` / `015`)**: App runtime (`dbl_flow_sales_app`) runs with least-privilege DML only, zero `POSTGRES_USER` / `dbl_flow_migrator` / `dbl_flow_backup` credentials injected into `sales-app`, cannot mutate `audit_events` (`prevent_audit_mutation()`), cannot bypass active `Recovery Quarantine` via column-restricted `runtime_recovery_state` updates, and cannot write to `public.dbl_flow_restore_sentinel` or `whatsapp_verification_consumed_challenges`. Default function `EXECUTE` for `dbl_flow_migrator` is revoked from `PUBLIC`. Schema changes execute exclusively inside short-lived `db-migrate` (`profiles: ["ops"]`).
+- **Network Isolation**: `postgres` (`5432`) and `sales-app` (`3000`) use `expose` only on isolated tenant bridge networks (`dbl_flow_prod_net`); only `caddy` binds `80`/`443` with TLS + HSTS. Base images are pinned by immutable `@sha256:` OCI index digests in `docker-compose.prod.yml` and `app/Dockerfile`.
 - **Session, Password & RBAC Hygiene**: `scrypt` per-user random salt, SHA-256 hashed opaque session cookies (`HttpOnly`, `SameSite=Lax`, `Secure`), CSRF protection (`x-csrf-token`), forced first-login password change (`403 PASSWORD_CHANGE_REQUIRED`), deactivated user session rejection, last-active-owner guard, and backend RBAC (`owner`/`manager`/`agent`).
-- **Channel & AI Guardrails**: Constant-time `X-Hub-Signature-256` verification over raw request bytes (`WhatsApp`), `x-telegram-bot-api-secret-token`, XML-escaped untrusted input prompts, deterministic catalog grounding check, and backend 24h WhatsApp customer-service window re-check at Outbox dispatch time.
-- **Backup Confidentiality & Tamper Auth**: AES-256-CBC PBKDF2 (`-iter 100000`) + keyed `HMAC-SHA256` verified before decryption (`verify-backup.sh`), rejecting keys stored inside `BACKUP_DIR`.
+- **Payment & Financial Integrity (`CR-07.R4` / `014`)**: Centralized payment transition matrix, row-locked `SELECT ... FOR UPDATE` state mutations, owner-only audited corrections with mandatory reasons, and honest separation of booked vs collected vs refunded totals.
+- **Conversation Coordination & Channel Guardrails (`CR-07.R2` / `012` + `CR-07.R3` / `013`)**: Durable conversation leases/fencing tokens, monotonic inbound sequencing, draft-bound confirmation guards, `X-Hub-Signature-256` constant-time checks, backend 24h WhatsApp window re-checks, and explicit target + challenge verification (`WHATSAPP_ENABLED=false` default).
+- **Backup Confidentiality & Tamper Auth (`CR-07.R1`)**: Fail-closed pre-dump key validation (>= 256-bit in prod), private `0700` staging, `AES-256-GCM` + `HKDF-SHA256` key separation + canonical metadata-bound `HMAC-SHA256` envelopes (`scripts/backup-envelope.mjs`), rejecting keys inside `BACKUP_DIR` and cleaning orphaned temporary files on `SIGTERM`/`SIGKILL` restarts.
 
 ---
 
@@ -14,10 +15,11 @@
 
 | ID | Risk | Severity | Status / Control |
 | :---: | :--- | :---: | :--- |
-| **RSK-01** | **Unapproved DBL EULA / Customer DPA (`LIC-01`)** | High | Blocking gate #9 prior to commercial contracts/v1.0.0 release. |
-| **RSK-02** | **Yemen (`+967`) Meta Verification & Card Billing (`UNVERIFIED`)** | High | Mitigated technically via `WhatsAppProvider` abstraction so a regional BSP (e.g. Kapso) can be added without core rewrite if needed; requires live market validation before GA. |
-| **RSK-03** | **Free-Tier AI Misconfiguration by Operators (`LIC-05`)** | High | Consumer Gemini/AI tiers violate Meta's training-prohibition terms; strictly banned in Admin Guide, Onboarding Checklist & Provider Compliance doc. |
-| **RSK-04** | **No Built-In Continuous WAL Archiving (`RPO = Cron Interval`)** | Medium | Explicitly documented in Admin/Runbook guides; transactions after latest cron backup are unrecoverable on total disk loss unless externally reconciled. |
-| **RSK-05** | **Unbenchmarked Capped `2 GB`/`4 GB` VPS Limits** | Medium | Current hardware sizing is an estimate derived from Compose `mem_limit` defaults; CI benchmarks ran on `~7.9 GB` RAM GitHub runners. |
-| **RSK-06** | **Offsite Backup Transport Unverified on Target Infra** | High | Documented `rclone`/`rsync` pattern + separated key vault; must be executed and restore-tested during store onboarding (Gate #6). |
+| **RSK-01** | **Unapproved DBL EULA / Customer DPA (`LIC-05`)** | High | Blocking Gate #9 prior to commercial contracts/`v1.0.0` release. Technical CycloneDX 1.5 SBOMs & notices do not substitute for legal review. |
+| **RSK-02** | **Yemen (`+967`) Meta Verification & Card Billing (`UNVERIFIED`)** | High | Mitigated technically via `WhatsAppProvider` abstraction; Meta rate cards, Yemeni card billing & Coexistence `+967` require live pilot validation. |
+| **RSK-03** | **Free-Tier AI Misconfiguration by Operators (`LIC-06`)** | High | Free consumer AI tiers violate Meta data-use terms; prohibited in Admin Guide, Onboarding Checklist & External Provider Compliance doc. |
+| **RSK-04** | **No Built-In Continuous WAL Archiving (`RPO = Cron Interval`)** | Medium | Documented in Admin/Runbook guides; transactions after latest cron snapshot are lost on total disk failure. |
+| **RSK-05** | **Unbenchmarked Capped `2 GB`/`4 GB` VPS Limits** | Medium | Compose limits remain estimates until load tested directly on constrained 2 GB / 4 GB VMs. |
+| **RSK-06** | **Offsite Backup Transport Unverified on Target Infra** | High | `backup-export.mjs` selects completed bundles locally, but live remote S3/SSH transfer + off-host restore must pass during store onboarding (Gate #6). |
 | **RSK-07** | **External Font CDN (`fonts.googleapis.com`)** | Low | Exposes dashboard browser IPs to Google Font CDN unless self-hosted later; graceful OS font fallback exists offline. |
+| **RSK-08** | **Alpine Container OS Copyleft Packages** | Medium | Pulled third-party containers contain upstream Alpine GPL/LGPL utilities (`container-apk-baseline.json`). Pre-built binary/tar appliance redistribution would trigger source-offer obligations (`LIC-03`). |

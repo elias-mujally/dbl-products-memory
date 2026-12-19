@@ -26,10 +26,18 @@ All major architecture and security decisions recorded cleanly across `CR-00`–
 - **Decision**: Integrate OpenAI and Google Gemini (`gemini-3.5-flash-lite` default) via zero-dependency HTTPS `fetch()` (`providerClients.ts`) with strict XML untrusted-input isolation (`promptBuilder.ts`) and catalog grounding checks (`groundingValidator.ts`), mandating paid commercial API accounts only.
 - **Rationale**: Zero third-party AI SDK license footprint (`0` SDK npm packages), full AbortSignal cancellation fidelity, and legal separation from free consumer tiers that permit training on customer chats.
 
-## ADR-07: Encrypt-then-MAC Authenticated Backups & Confirmed Upgrade Rollback Gate (`CR-05`)
-- **Decision**: Require encryption key files strictly outside `BACKUP_DIR`; pair `AES-256-CBC PBKDF2` dumps with keyed `HMAC-SHA256` (`.dump.enc.hmac`) verified before decryption (`verify-backup.sh`, `ops-health.sh`); require `--confirm-rollback` with `--auto-rollback` in `upgrade.sh`.
-- **Rationale**: Unauthenticated `SHA-256` alone is malleable if an attacker can replace both `.dump.enc` and `.sha256`; silent automatic rollback without confirmation risks silently wiping transactions committed after upgrade start.
+## ADR-07: Authenticated `AES-256-GCM` Backup Envelopes & Confirmed Upgrade Rollback Gate (`CR-05` + `CR-07.R1`)
+- **Decision**: Require encryption key files (`>= 256-bit` in production) strictly outside `BACKUP_DIR`; validate keys fail-closed prior to dump, stage privately (`0700`), and encrypt via `scripts/backup-envelope.mjs` using `AES-256-GCM` + `HKDF-SHA256` key separation + canonical metadata-bound `HMAC-SHA256` authentication covering format version, store identity, snapshot identity, DB identity, timestamp, product version, migrations, cipher, key ID, and ciphertext digest; require `--confirm-rollback` alongside `--auto-rollback` in `upgrade.sh`.
+- **Rationale**: Plaintext dumps left behind on failed encryption (`CR07-01`) or unauthenticated metadata (`CR07-05`) undermine backup confidentiality and cross-store restore provenance; silent rollback without confirmation risks wiping transactions committed after upgrade start.
 
-## ADR-08: Explicit Live-Verification State Separation & Automatic Invalidation
-- **Decision**: Track `whatsapp_live_verified` and `whatsapp_live_config_hash` (`011_cr04_whatsapp_channel.sql`) so any change to WhatsApp credentials/WABA/phone invalidates prior live verification; default `WHATSAPP_ENABLED=false`; require out-of-band evidence (`scripts/verify-whatsapp-live.mjs`, `verify-telegram-live.mjs`) before declaring any external channel commercially active.
-- **Rationale**: Prevents simulated CI passes or stale verification flags from masquerading as live telecom readiness on production credentials.
+## ADR-08: Explicit Live-Verification State Separation & Automatic Invalidation (`CR-04` + `CR-07.R3`)
+- **Decision**: Track `whatsapp_live_verified`, explicit target identity, expiring inbound webhook challenge, outbox `provider_message_id` delivery evidence, and `whatsapp_live_config_hash` (`011` + `013`) so any change to WhatsApp credentials/WABA/phone invalidates prior live verification; keep `WHATSAPP_ENABLED=false` by default and require genuine live evidence (`scripts/verify-whatsapp-live.mjs`, `verify-telegram-live.mjs`).
+- **Rationale**: Prevents simulated CI runs, unrelated customer threads (`CR07-03`), or stale flags from impersonating live telecom readiness.
+
+## ADR-09: Runtime Database Least Privilege Separation (`CR-07.R5` / `015`)
+- **Decision**: Separate PostgreSQL identities strictly: long-lived `sales-app` runs as `dbl_flow_sales_app` with zero `POSTGRES_USER`, `dbl_flow_migrator`, or `dbl_flow_backup` credentials injected; schema migrations execute exclusively in short-lived `db-migrate` (`profiles: ["ops"]`). Protect `audit_events`, active `Recovery Quarantine` columns, `public.dbl_flow_restore_sentinel`, and `whatsapp_verification_consumed_challenges` via database triggers/grants and revoke default function `EXECUTE` for `dbl_flow_migrator` from `PUBLIC`.
+- **Rationale**: Eliminates standing exposure of schema-owner/admin credentials inside the network-facing API runtime (`CR07-06`).
+
+## ADR-10: Schema-Validated CycloneDX 1.5 SBOMs & Immutable Container Digests (`CR-07.R6`)
+- **Decision**: Generate modular & unified CycloneDX 1.5 SBOMs using `@cyclonedx/cyclonedx-npm` + verified container metadata + Linux CI Alpine APK extraction, validated with `Ajv` against official CycloneDX 1.5 JSON schemas (`bom-1.5.schema.json`), and pin all container images in `docker-compose.prod.yml` and `app/Dockerfile` to immutable `@sha256:` OCI index digests.
+- **Rationale**: Eliminates custom invalid SBOM schemas (`CR07-07`), mutable image tag drift, and stale qualification claims (`CR07-09`).

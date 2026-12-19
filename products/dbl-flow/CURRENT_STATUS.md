@@ -1,29 +1,41 @@
-# Current Engineering State — DBL Flow (`CR-00` to `CR-06`)
+# Current Engineering State — DBL Flow (`CR-00` to `CR-07.R6`)
 
-**Last Updated:** 2026-12-14  
-**Repository:** [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow)  
-**Product Version:** `0.2.0` (Native Edition Release Candidate — NOT tagged `v1.0.0`)  
-**`main` HEAD (Approved CR-07 Audit Baseline):** [`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`](https://github.com/elias-mujally/DBL-Flow/commit/9fdb90f1b21e4e043dfae2ece98bf48b870e0096)
+**Last Updated:** 2026-12-18
+**Repository:** [`elias-mujally/DBL-Flow`](https://github.com/elias-mujally/DBL-Flow)
+**Product Version:** `0.2.0` (Native Edition Release Candidate — Commercial Release Verdict: **`NO-GO`**)
+**Verified `main` HEAD (Post-`CR-07.R5` PR #11 Merge):** [`2915bb49b546c4a694737af7a48f92abae6a5b5d`](https://github.com/elias-mujally/DBL-Flow/commit/2915bb49b546c4a694737af7a48f92abae6a5b5d) (`5/5` CI [`50128996923`](https://github.com/elias-mujally/DBL-Flow/actions/runs/50128996923))
+**Original Audited Codex Baseline (`PR #6`):** [`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`](https://github.com/elias-mujally/DBL-Flow/commit/9fdb90f1b21e4e043dfae2ece98bf48b870e0096)
 
 ---
 
-## Commercial Closure Program Progression (`CR-00` → `CR-06`)
+## Commercial Closure & Audit Remediation Progression (`CR-00` → `CR-07.R6`)
 
-| Stage | Scope | PR / Branch | Final Commit / Merge Commit | CI Verification | Status |
+| Stage | Scope | PR / Branch | Final / Merge Commit | CI Verification | Status |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| **Phase 02–03.5C Baseline** | MVP, Security Hardening, Native Scheduler/Outbox, Recovery Sentinel, Packaging | [PR #1](https://github.com/elias-mujally/DBL-Flow/pull/1) | Head `69a80f5b847e8dd73026d2850a1b93797667138f` → Merge `ad0ff5c923a4274bc113ac1c0ada46d6d0aee04c` | CI Green | **MERGED** |
-| **CR-00** | Commercial Release Baseline Exploration & Audit Report | N/A (read-only audit on `v0.2.0`) | Audited baseline before CR-01 | N/A | **COMPLETED** |
-| **CR-01 + CR-01.V** | Clean Store Categories, Atomic Product/Stock, Telegram Outbox Handoff, Order/Payment RBAC, Prod Demo/Simulator Gating | [PR #2](https://github.com/elias-mujally/DBL-Flow/pull/2) (`feature/cr-01-core-commercial-completion`) | Final `5c414ca56d6811458391116b24658a2a2dacdd10` → Merge `d4ed8fef2c00cd08f5a34b1b548772d21bc13ad4` | Full CI Green | **MERGED** |
-| **CR-02** | Automation Control Center UI, Recovery Quarantine Reconciliation UI, Staff Role/Active RBAC & Last-Owner Guard, Full Business Settings | [PR #3](https://github.com/elias-mujally/DBL-Flow/pull/3) (`feature/cr-02-operational-control-recovery`) | Final `cb8499877a3aebd99360712bdaf56285a7313b6f` → Merge `ed6de2f2149d33c113603a10f4b3582bb80a9f86` | Full CI + CR-02 E2E Green | **MERGED** |
-| **CR-03** | WhatsApp Provider & Yemen Market Feasibility Research (`Meta Direct` chosen with provider abstraction) | Architecture study (`docs/cr03-cr04-whatsapp-decision-record.md`) | Documented in CR-04 PR #4 | Documented | **COMPLETED** |
-| **CR-04** | Provider-Agnostic `WhatsAppProvider`, Meta Cloud API Implementation, Signed Batch Webhook, 24h Window & Template Gate, Dashboard Panel | [PR #4](https://github.com/elias-mujally/DBL-Flow/pull/4) (`feature/cr-04-native-whatsapp-integration`) | Final `50baddb974d6a5cc4585233ff6061506585dea67` → Merge `9bac82b4bf4d8fb22979ce53bfe933be6443113d` | [Post-merge Run `49161947649`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49161947649) 5/5 Green | **MERGED** *(WA live `BLOCKED`)* |
-| **CR-05 + Closure Hardening** | Prod Install, Dual-Tenant Isolation, Keyed HMAC Backups, Real Cron, Prior-Release Package Upgrade (`CR-02 -> CR-05 RC`), Rollback Gate, Ops Monitor, Benchmarks, Dynamic CI Ports | [PR #5](https://github.com/elias-mujally/DBL-Flow/pull/5) (`feature/cr-05-production-deployment-qualification`) | Final `9b87e36cefb4cfd27a9d2c06a22a8fa0141cd198` → Merge `bb68f5d6dc3945015fc50eab18931b9a0c708469` | [PR Run `49209335857`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49209335857), [Post-merge Run `49210070517`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49210070517) 5/5 Green | **MERGED** |
-| **CR-06** | Documentation Overhaul, CycloneDX SBOM (`docs/compliance/sbom.json`) & Licensing Risk Register, External Provider Compliance, AR/EN Customer Guides, Product Memory (`PR #43`), Release Readiness Register, CR-07 Audit Package | [PR #6](https://github.com/elias-mujally/DBL-Flow/pull/6) (`feature/cr-06-documentation-licensing-memory`) + `dbl-products-memory` [PR #43](https://github.com/elias-mujally/dbl-products-memory/pull/43) | Final `24330a70eae672191f2de94fab083310b54549cd` → Merge `9fdb90f1b21e4e043dfae2ece98bf48b870e0096` | [PR Run `49211174020`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49211174020), [Push Run `49211167313`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49211167313), [Post-merge Run `49293961232`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49293961232) 5/5 Green | **MERGED** |
-| **CR-07** | Independent Engineering Audit by **Codex** (target baseline `9fdb90f1b21e4e043dfae2ece98bf48b870e0096`) | Not started | — | — | **NOT STARTED** |
+| **Phase 02–03.5C Baseline** | MVP, Security Hardening, Native Scheduler/Outbox, Recovery Sentinel, Packaging | [PR #1](https://github.com/elias-mujally/DBL-Flow/pull/1) | Merge `ad0ff5c923a4274bc113ac1c0ada46d6d0aee04c` | CI Green | **MERGED** |
+| **CR-00 .. CR-05** | Clean Onboarding, Control Center, Recovery UI, Staff RBAC, Provider-Agnostic Meta WhatsApp Cloud API, Dual-Tenant Isolation, Cron DR, Upgrades | [PR #2](https://github.com/elias-mujally/DBL-Flow/pull/2) .. [PR #5](https://github.com/elias-mujally/DBL-Flow/pull/5) | PR #5 Merge `bb68f5d6dc3945015fc50eab18931b9a0c708469` | [`49210070517`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49210070517) `5/5` Green | **MERGED** |
+| **CR-06** | Initial Docs Overhaul, SBOM Prep, Product Memory (`PR #43`), CR-07 Audit Prep *(Audited Codex Baseline)* | [PR #6](https://github.com/elias-mujally/DBL-Flow/pull/6) + `dbl-products-memory` [PR #43](https://github.com/elias-mujally/dbl-products-memory/pull/43) | Merge `9fdb90f1b21e4e043dfae2ece98bf48b870e0096` | [`49293961232`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49293961232) `5/5` Green | **MERGED** |
+| **CR-07 (Independent Audit)** | Independent Codex Engineering Audit on `9fdb90f1...` (identified `CR07-01..CR07-10`) | Audited by Codex | `9fdb90f1b21e4e043dfae2ece98bf48b870e0096` | Evidence Report (`10` findings) | **BASELINE FROZEN** |
+| **CR-07.R1** | `CR07-01` (`P1`) & `CR07-05` (`P2`): Fail-closed `AES-256-GCM` + `HKDF-SHA256` + metadata HMAC backup envelopes & `SIGKILL`/disk-full cleanup | [PR #7](https://github.com/elias-mujally/DBL-Flow/pull/7) | Head `dd899fd6` → Merge `c997b0bac6622de7355ba13a4e060929edeb981e` | [`49345505394`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49345505394) `5/5` Green | **MERGED** *(Pending `CR-07.V`)* |
+| **CR-07.R2** | `CR07-02` (`P1`) & `CR07-04` (`P2`): Durable conversation coordination leases (`012`), draft confirmation binding & stage-isolated benchmark | [PR #8](https://github.com/elias-mujally/DBL-Flow/pull/8) | Head `e9aac2d3` → Merge `098c7ccdc7a115c0d15931bed08946eee3e876c5` | [`49590699654`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49590699654) `5/5` Green | **MERGED** *(Pending `CR-07.V`)* |
+| **CR-07.R3** | `CR07-03` (`P1`): Explicit target identity + expiring webhook challenge + outbox delivery correlation for WhatsApp verification (`013`) | [PR #9](https://github.com/elias-mujally/DBL-Flow/pull/9) | Head `eb27eee9` → Merge `3103bf652b46015a2a79c0f405a5a4526806230d` | [`49617561770`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49617561770) `5/5` Green | **MERGED** *(Pending `CR-07.V`)* |
+| **CR-07.R4** | `CR07-08` (`P2`): Payment transition matrix, atomic `FOR UPDATE` guards & audited owner financial corrections (`014`) | [PR #10](https://github.com/elias-mujally/DBL-Flow/pull/10) | Head `26c1264c` → Merge `34b6d21bec31f029f82eef5be13126108744a1f1` | [`49648709230`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49648709230) `5/5` Green | **MERGED** *(Pending `CR-07.V`)* |
+| **CR-07.R5** | `CR07-06` (`P2`): Runtime least-privilege DB role (`dbl_flow_sales_app`), short-lived `db-migrate` (`ops` profile), quarantine/default-privilege hardening (`015`) | [PR #11](https://github.com/elias-mujally/DBL-Flow/pull/11) | Head `86a261b9` → Merge `2915bb49b546c4a694737af7a48f92abae6a5b5d` | [`50128996923`](https://github.com/elias-mujally/DBL-Flow/actions/runs/50128996923) `5/5` Green | **MERGED** *(Pending `CR-07.V`)* |
+| **CR-07.R6** | `CR07-07` (`P2`), `CR07-09` (`P3`), `CR07-10` (`P2`): Official CycloneDX 1.5 SBOMs (`300` components incl. `102` live Alpine APKs) + Ajv, pinned container `@sha256` digests, complete archive/links, Meta pricing docs | [PR #12 (Draft)](https://github.com/elias-mujally/DBL-Flow/pull/12) | Head `a5cc7b880e2ebff3c02943e20984777b5ac3ca7f` (open Draft) | Local `89/89` backend + `8/8` frontend + `6/6` Ajv SBOM PASS; CI running | **OPEN DRAFT PR** |
+| **CR-07.V** | Independent Verification of `CR07-01..CR07-10` by Codex | Not started | Target after `PR #12` closure | Pending | **PENDING** |
 
 ---
 
-## Verified Local vs External Status Distinction
+## CR-07 Findings Remediation Status (`CR07-01` .. `CR07-10`)
 
-- **Software Stack, Security, Isolation & Packaging**: `PASS` in automated CI (Windows CRLF packaging + Ubuntu Docker Compose + PostgreSQL 17 integration + FI-01..FI-10 failure injection + Playwright E2E + Dual-Tenant + Encrypted HMAC DR + Real Cron + CR-02 Prior Upgrade).
-- **Live External Services (`Telegram`, `WhatsApp`, `Gemini`/`OpenAI`, `Yemen +967`, `Offsite Backup`, `Legal EULA`)**: Explicitly **UNVERIFIED / BLOCKED** — tracked in [`RELEASE_ACCEPTANCE_GATES.md`](RELEASE_ACCEPTANCE_GATES.md).
+Every finding remains **`REMEDIATED — PENDING INDEPENDENT VERIFICATION`** until **`CR-07.V`** independently re-verifies runtime evidence:
+- `CR07-01` (`P1`): Failed encrypted backup leaves plaintext → `PR #7` (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-02` (`P1`): Overlapping sales turns can fail confirmation → `PR #8` (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-03` (`P1`): WhatsApp live verification can target unrelated customer → `PR #9` (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-04` (`P2`): Benchmark counts acknowledgements / mixes stages → `PR #8` (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-05` (`P2`): Backup auth omits provenance & metadata → `PR #7` (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-06` (`P2`): Migration credentials available to long-lived API → `PR #11` (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-07` (`P2`): Invalid/incomplete SBOM & distribution licensing evidence → `PR #12` Draft (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-08` (`P2`): Unsupported payment transitions & insufficient correction auditing → `PR #10` (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-09` (`P3`): Stale/inaccurate release qualification evidence → `PR #12` Draft (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
+- `CR07-10` (`P2`): Incorrect/outdated Meta WhatsApp pricing docs → `PR #12` Draft (`REMEDIATED — PENDING INDEPENDENT VERIFICATION`)
