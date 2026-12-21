@@ -15,7 +15,7 @@
 
 | ID | Risk | Severity | Status / Control |
 | :---: | :--- | :---: | :--- |
-| **RSK-01** | **Unapproved DBL EULA / Customer DPA (`LIC-05`)** | High | Blocking Gate #9 prior to commercial contracts/`v1.0.0` release. Technical CycloneDX 1.5 SBOMs & notices do not substitute for legal review. |
+| **RSK-01** | **Unapproved DBL EULA / Customer DPA (`LIC-05 — PENDING_FOUNDER_LEGAL_SIGNOFF`)** | High | Blocking Gate #9 prior to commercial contracts/`v1.0.0` release. Technical CycloneDX 1.5 SBOMs & notices do not substitute for legal review. |
 | **RSK-02** | **Yemen (`+967`) Meta Verification & Card Billing (`UNVERIFIED`)** | High | Mitigated technically via `WhatsAppProvider` abstraction; Meta rate cards, Yemeni card billing & Coexistence `+967` require live pilot validation. |
 | **RSK-03** | **Free-Tier AI Misconfiguration by Operators (`LIC-06`)** | High | Free consumer AI tiers violate Meta data-use terms; prohibited in Admin Guide, Onboarding Checklist & External Provider Compliance doc. |
 | **RSK-04** | **No Built-In Continuous WAL Archiving (`RPO = Cron Interval`)** | Medium | Documented in Admin/Runbook guides; transactions after latest cron snapshot are lost on total disk failure. |

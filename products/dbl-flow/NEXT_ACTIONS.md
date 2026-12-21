@@ -2,11 +2,11 @@
 
 Ordered sequence from current **`CR-07.R6`** (`NO-GO` for commercial launch) toward **`CR-07.V`** and `v1.0.0`:
 
-1. **Complete & Review `CR-07.R6` (`PR #12` Draft + Memory Draft PR)**:
-   - Populate `docs/compliance/container-apk-baseline.json` from Linux CI's live Docker extraction artifact and verify `5/5` CI passes on `DBL-Flow` [`PR #12`](https://github.com/elias-mujally/DBL-Flow/pull/12).
-   - Review and merge `PR #12` and this `dbl-products-memory` Draft PR only upon Founder approval.
+1. **CR-07 Remediation Merged & Frozen (`2026-12-21`)**:
+   - `DBL-Flow` [`PR #12`](https://github.com/elias-mujally/DBL-Flow/pull/12) merged into `main` at **`c13059d55dfb78868321f57872baaca4049e81f9`** (`5/5` post-merge CI [`50805595378`](https://github.com/elias-mujally/DBL-Flow/actions/runs/50805595378)).
+   - Candidate `v0.2.0-rc1` tarball SHA-256: `98a40b89f3ccfab1e0eef9821793b6a17f7ba9348d478ba3cad22351e4be56bb`; built `linux/amd64` app image ID: `sha256:6e9e9778f615c47942215c7ec4ff4f9ce366dd401b8a23ab8d2c69d101dcf234`.
 2. **Independent Audit Re-Verification (`CR-07.V` by Codex)**:
-   - Audit `elias-mujally/DBL-Flow` using [`DBL-Flow/docs/audit/cr07-v-independent-audit-handoff.md`](https://github.com/elias-mujally/DBL-Flow/blob/fix/cr-07-r6-release-evidence-licensing/docs/audit/cr07-v-independent-audit-handoff.md) to independently verify all 10 findings (`CR07-01..CR07-10`). No finding is closed until `CR-07.V` completes.
+   - Audit `elias-mujally/DBL-Flow` at frozen commit **`c13059d55dfb78868321f57872baaca4049e81f9`** using [`DBL-Flow/docs/audit/cr07-v-independent-audit-handoff.md`](https://github.com/elias-mujally/DBL-Flow/blob/main/docs/audit/cr07-v-independent-audit-handoff.md) to independently verify all 10 findings (`CR07-01..CR07-10`). Original baseline readiness score remains **`68/100`** unchanged until `CR-07.V` concludes.
 3. **External Live & Market Qualifications (Founder / Operator / Pilot Merchant)**:
    - Execute `node scripts/verify-telegram-live.mjs` with a live merchant test bot & phone (`BLOCKED` until executed).
    - Execute `node scripts/verify-whatsapp-live.mjs` with a live Meta Developer Test Number / Merchant WABA (`BLOCKED`; inspect Yemen `+967` USD rate card & card billing inside Meta WhatsApp Manager).

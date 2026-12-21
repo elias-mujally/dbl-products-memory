@@ -1,6 +1,6 @@
 # Deployment Qualification Evidence — DBL Flow (`CR-05` & `CR-07.R1..R6`)
 
-Latest verified `main` merge: [`2915bb49b546c4a694737af7a48f92abae6a5b5d`](https://github.com/elias-mujally/DBL-Flow/commit/2915bb49b546c4a694737af7a48f92abae6a5b5d) ([`50128996923`](https://github.com/elias-mujally/DBL-Flow/actions/runs/50128996923) `5/5` green), pending independent `CR-07.V` verification.
+Latest verified `main` merge: [`c13059d55dfb78868321f57872baaca4049e81f9`](https://github.com/elias-mujally/DBL-Flow/commit/c13059d55dfb78868321f57872baaca4049e81f9) ([`50805595378`](https://github.com/elias-mujally/DBL-Flow/actions/runs/50805595378) `5/5` green), pending independent `CR-07.V` verification.
 
 ## Verified Operational & DR Capabilities
 
@@ -15,5 +15,5 @@ Latest verified `main` merge: [`2915bb49b546c4a694737af7a48f92abae6a5b5d`](https
    - Verified `scripts/upgrade.sh` cleanly applies migrations over prior releases (`012..015` verified across R2–R5 runs), rejects unsafe rollback without `--confirm-rollback` (`ROLLBACK_REFUSED`), and fails closed against legacy single-privilege Compose configurations.
 5. **Stage-Isolated Concurrency Benchmark (`CR-07.R2`, `PR #8`)**:
    - `tests/perf/benchmark-cr05.mjs` isolates queue wait, AI latency, and end-to-end fulfillment timing across concurrent conversations (`012` conversation leases & fencing tokens) without weakening production rate limiters. Dedicated `2 GB` / `4 GB` capped VPS tests remain `UNVERIFIED`.
-6. **Verified Container Traceability & Package Completeness (`CR-07.R6`, `PR #12` Draft)**:
-   - `docker-compose.prod.yml` & `app/Dockerfile` pin immutable OCI `@sha256:` index digests for `postgres:17.12-alpine`, `caddy:2.9.1-alpine`, and `node:24.19.0-alpine`; `scripts/package-release.sh` ships CycloneDX 1.5 SBOMs (`Ajv` schema-validated), notices, license texts, AR/EN guides, and resolves every internal doc link cleanly.
+6. **Verified Container Traceability & Package Completeness (`CR-07.R6`, `PR #12` Merged `c13059d5`)**:
+   - `docker-compose.prod.yml` & `app/Dockerfile` pin immutable OCI `@sha256:` index digests for `postgres:17.12-alpine`, `caddy:2.9.1-alpine`, and `node:24.19.0-alpine`; `linux/amd64` OS APK extraction (`102` packages) and Compose acceptance verified (`linux/arm64` `UNVERIFIED_NOT_EXTRACTED`); `v0.2.0-rc1` tarball (`149` files, LF-only) reproduced bit-for-bit (`98a40b89f3ccfab1e0eef9821793b6a17f7ba9348d478ba3cad22351e4be56bb`).

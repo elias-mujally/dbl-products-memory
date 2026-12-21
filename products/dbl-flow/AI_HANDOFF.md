@@ -22,11 +22,12 @@ Use this file to resume work on **DBL Flow** accurately without depending on pri
 ## Engineering Baseline Snapshot
 
 - **Primary Codebase**: `https://github.com/elias-mujally/DBL-Flow`
-- **Original Audited `CR-07` Codex Baseline (`PR #6`)**: [`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`](https://github.com/elias-mujally/DBL-Flow/commit/9fdb90f1b21e4e043dfae2ece98bf48b870e0096) (`5/5` CI [`49293961232`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49293961232))
-- **Latest Verified `main` Merge (`PR #11` / `CR-07.R5`)**: [`2915bb49b546c4a694737af7a48f92abae6a5b5d`](https://github.com/elias-mujally/DBL-Flow/commit/2915bb49b546c4a694737af7a48f92abae6a5b5d) (`5/5` CI [`50128996923`](https://github.com/elias-mujally/DBL-Flow/actions/runs/50128996923))
-- **Active `CR-07.R6` Draft PR**: [`PR #12`](https://github.com/elias-mujally/DBL-Flow/pull/12) (`fix/cr-07-r6-release-evidence-licensing` — unmerged pending review/closure)
+- **Original Audited `CR-07` Codex Baseline (`PR #6`)**: [`9fdb90f1b21e4e043dfae2ece98bf48b870e0096`](https://github.com/elias-mujally/DBL-Flow/commit/9fdb90f1b21e4e043dfae2ece98bf48b870e0096) (original readiness score **`68/100`**, unmodified; `5/5` CI [`49293961232`](https://github.com/elias-mujally/DBL-Flow/actions/runs/49293961232))
+- **Frozen `CR-07.V` Candidate Product `main` (`PR #12` / `CR-07.R6` Merge)**: [`c13059d55dfb78868321f57872baaca4049e81f9`](https://github.com/elias-mujally/DBL-Flow/commit/c13059d55dfb78868321f57872baaca4049e81f9) (`5/5` post-merge CI [`50805595378`](https://github.com/elias-mujally/DBL-Flow/actions/runs/50805595378))
+- **Frozen Candidate Artifacts (`v0.2.0-rc1`)**: `dbl-flow-sales-v0.2.0-rc1.tar.gz` SHA-256 `98a40b89f3ccfab1e0eef9821793b6a17f7ba9348d478ba3cad22351e4be56bb` (bit-for-bit reproducible locally & in Windows CI); `dbl-flow-sales:0.2.0` (`linux/amd64` built ID) `sha256:6e9e9778f615c47942215c7ec4ff4f9ce366dd401b8a23ab8d2c69d101dcf234`.
+- **Architecture & Legal Scope**: `linux/amd64` verified; `linux/arm64` OS APK & runtime acceptance **`UNVERIFIED_NOT_EXTRACTED`**; **`LIC-05 — PENDING_FOUNDER_LEGAL_SIGNOFF`**.
 - **Database Migrations Current Range**: `14` active files (`002_dbl_flow_sales_mvp.sql` through `015_cr07_r5_privilege_separation.sql`; `001` does not exist in history).
-- **Next Scheduled Milestone**: Complete `CR-07.R6` CI & review, then run Independent Engineering Re-Verification **`CR-07.V`** across all 10 findings (`CR07-01..CR07-10`) using [`DBL-Flow/docs/audit/cr07-v-independent-audit-handoff.md`](https://github.com/elias-mujally/DBL-Flow/blob/fix/cr-07-r6-release-evidence-licensing/docs/audit/cr07-v-independent-audit-handoff.md).
+- **Next Scheduled Milestone**: Independent Engineering Re-Verification **`CR-07.V`** across all 10 findings (`CR07-01..CR07-10`) using [`DBL-Flow/docs/audit/cr07-v-independent-audit-handoff.md`](https://github.com/elias-mujally/DBL-Flow/blob/main/docs/audit/cr07-v-independent-audit-handoff.md). Commercial Release remains **`NO-GO`**.
 
 ---
 
